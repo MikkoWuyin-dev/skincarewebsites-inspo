@@ -186,15 +186,19 @@ def is_african(s):
 para("SKIN IN MOTION", size=9, bold=True, color=CLAY, space_after=4, caps=True)
 h = doc.add_paragraph()
 h.paragraph_format.space_after = Pt(6)
-r = h.add_run("36 skincare landing pages\nthat actually move.")
+r = h.add_run(f"{len(SITES)} skincare landing pages\nthat actually move.")
 r.font.name = "Georgia"; r.font.size = Pt(30); r.font.bold = False
 r.font.color.rgb = INK
 para("A verified teardown of interactive skincare and beauty landing pages — benchmarked "
-     "against Honeydew, with African and Nigerian brands surfaced throughout.",
+     "against Honeydew, with African and Nigerian brands surfaced throughout and a clinical / "
+     "assessment-led cluster adjacent to acniret.com.",
      size=12, italic=True, color=STONE, space_after=14)
 
 # stat strip
-stats = [("36", "pages reviewed"), ("11", "Awwwards winners"), ("10", "African / Nigerian"), ("3", "tiers")]
+stats = [(str(len(SITES)), "pages reviewed"),
+         (str(sum(1 for x in SITES if any("Awwwards" in a for a in (x.get("awards") or [])))), "Awwwards winners"),
+         (str(sum(1 for x in SITES if x.get("region") in AFRICAN)), "African / Nigerian"),
+         (str(sum(1 for x in SITES if x.get("cluster") == "clinical")), "clinical")]
 t = doc.add_table(rows=1, cols=4)
 t.alignment = WD_TABLE_ALIGNMENT.LEFT
 for i, (n, lab) in enumerate(stats):
@@ -228,6 +232,13 @@ for key, title in TIER_ORDER:
     p.paragraph_format.space_after = Pt(5)
     rich(p, [(title.split(" — ")[0] + "  ", dict(bold=True, size=10, color=CLAY)),
              (TIER_BLURB[key], dict(size=10))])
+
+doc.add_heading("The clinical cluster", level=2)
+para("Ten entries are tagged clinical — the assessment-led, teledermatology and prescription-skincare "
+     "cohort adjacent to acniret.com: Curology, Ro Derm, Dermatica, Skin + Me, Agency, Musely, "
+     "Typology, Renude, Hims and Uncover Skincare. They are the counter-example to the rest of the "
+     "file: they win on typography and photography discipline rather than motion, because for a "
+     "prescription service credibility is the aesthetic. Look for the CLINICAL tag on each entry.")
 
 doc.add_heading("How every link was verified", level=2)
 para("Every URL was checked in December 2026 against the live site, an awards entry "
@@ -277,6 +288,13 @@ for tier_key, tier_title in TIER_ORDER:
         meta = [m for m in meta if m]
         pm = para(" · ".join(meta), size=8.5, color=STONE, space_after=6)
         pm.runs[0].font.all_caps = True
+
+        if s.get("cluster") == "clinical":
+            ptag = doc.add_paragraph()
+            ptag.paragraph_format.space_after = Pt(6)
+            rt = ptag.add_run("  CLINICAL / ASSESSMENT-LED  ")
+            rt.font.size = Pt(7.5); rt.bold = True; rt.font.color.rgb = STONE
+            rt.font.all_caps = True
 
         if is_african(s):
             ptag = doc.add_paragraph()
@@ -374,6 +392,18 @@ FINDINGS = [
      "TWYG, Gisou, Topicals) or Framer (Lóvi). Only the museum pieces — La Rosée, Garoa — needed "
      "a bespoke stack. A Nigerian brand can reach tier-2 quality on Shopify alone."),
 ]
+FINDINGS.extend([
+    ("Clinical sites win on a typeface, not on animation.",
+     "The assessment-led cohort — Curology, Dermatica, Ro Derm, Musely — is almost motionless. "
+     "What carries them is typographic and photographic discipline: Curology's Skintype, Dermatica's "
+     "journal-footnote typeface, Pentagram's condition tags laid over unretouched portraits. For a "
+     "prescription service, credibility is the aesthetic; motion would actively hurt."),
+    ("Show the condition, and name it precisely.",
+     "Musely opens its diagnostic with photographs of melasma, sun spots and acne scarring rather "
+     "than a smiling model, and names each one literally. That single decision does more trust work "
+     "than any amount of confidence copy — and for a Lagos hyperpigmentation brand the market is far "
+     "larger than it is in California."),
+])
 for i, (head, body) in enumerate(FINDINGS, 1):
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(10)
@@ -415,7 +445,7 @@ para("Capturing live animated sites is not possible from this environment, so im
 # ---------------------------------------------------------------- appendix table
 doc.add_page_break()
 doc.add_heading("Appendix — the full list at a glance", level=1)
-para("All 36, in the order they appear above.", size=9, italic=True, color=STONE)
+para(f"All {len(SITES)}, in the order they appear above.", size=9, italic=True, color=STONE)
 
 rows = [("", "Brand", "Region", "Platform", "Status")]
 for i, s in enumerate(sorted(SITES, key=lambda x: (["top", "strong", "watch"].index(x["tier"]))), 1):

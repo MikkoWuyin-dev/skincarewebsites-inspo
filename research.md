@@ -1,9 +1,9 @@
 # Skin in Motion
-## 36 skincare landing pages that actually move
+## 46 skincare landing pages that actually move
 
-A verified teardown of interactive skincare and beauty landing pages — benchmarked against [Honeydew](https://www.honeydew.com/), with African and Nigerian brands surfaced throughout.
+A verified teardown of interactive skincare and beauty landing pages — benchmarked against [Honeydew](https://www.honeydew.com/), with African and Nigerian brands surfaced throughout and a clinical / assessment-led cluster adjacent to [acniret.com](https://www.acniret.com/).
 
-**36 pages · 11 Awwwards winners · 10 African/Nigerian (5 Nigeria-based) · Compiled December 2026.**
+**46 pages · 11 Awwwards winners · 10 African/Nigerian · 10 clinical · Compiled December 2026.**
 
 ---
 
@@ -196,11 +196,65 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — WordPress, Shopify, Custom animation layer, Logo animation, Motion typography
 - **Links** — [Live site](https://deonlibra.com) · [Studio case study](https://nicepeople.com/Deon-Libra-Website-Preview)
 
+## 11 — Curology  **`CLINICAL`**
+
+*Custom prescription formula, wrapped in a rebrand that made science feel warm*
+
+**North America · San Francisco, USA — founded by Dr. David Lortscher; 2022 identity by Gretel · Next.js · 2022 rebrand**
+
+![Curology](assets/img/curology.jpg)
+*screenshot — Full-page capture via ecomm.design — the live homepage, top to footer.*
+
+- **Motion & interaction** — Deliberately restrained. The movement is hierarchy, not spectacle: the purple hero holds still while the review wall beneath it does the persuading, then "How it works" counts 1-2-3-4 in oversized numerals. Hover states are quiet. Nothing bounces.
+- **Art direction** — The best-executed clinical identity in the category. "Warm Science" as a stated design principle: a custom typeface (Skintype) whose ink traps mimic product being squeezed from a tube, a signature "Squeeze" curve cropped from the brand C, and a modular grid borrowed from the periodic table. Lavender against bone. Skin is photographed unretouched, acne and all.
+- **Copy & voice** — Plain and reassuring, never clinical-cold — "Skincare personalized for you", "Real patients. Real results." The three-step explanation does the trust work a wall of certifications cannot.
+- **Why it matters** — This is the single most instructive example for a Nigerian clinical brand, because it proves the category does not have to look like a pharmacy. It solves the exact problem acniret.com faces: how do you make a prescription medicine feel safe, warm and modern? Answer: a bespoke typeface, a stated design philosophy, and photography that refuses to retouch skin.
+- **Build** — The type system is the budget. A custom typeface is a five-figure line item that pays for itself across every touchpoint. The quiz → photo → provider funnel is ordinary; what elevates it is that the brand system survives contact with a form.
+- **Awards & signals** — Rebrand by Gretel (D&AD and Type Directors Club recognition) · Custom typeface "Skintype" via Dinamo
+- **Stack** — Next.js, Custom typeface (Skintype), Periodic-table modular grid, Illustration system, Quiz → photo upload → provider review
+- **Links** — [Live site](https://curology.com) · [Rebrand case study (Gretel)](https://www.nicolejahns.com/curology-rebrand)
+
+## 12 — Ro Derm  **`CLINICAL`**
+
+*Condition tags, skin cross-sections, and a gender-neutral clinic*
+
+**North America · New York, USA — identity by Pentagram · Next.js · 2022 → 2026**
+
+![Ro Derm](assets/img/ro-derm.jpg)
+*design — Pentagram brand-identity photography — a patient portrait overlaid with the colour-coded condition tags. Identity work, not a UI capture.*
+
+- **Motion & interaction** — Minor and purposeful. The identity does the work: colour-coded textual tags describing conditions and ingredients, laid over portraits like annotation. Transitions are flat cuts — the system moves by rearranging its own components rather than by animating them.
+- **Art direction** — A rare case of a design studio solving a medical information problem visually. Custom icons use a cross-section of skin to show micro-level interactions. Portraits are documentary and unretouched. Bands of imagery are set inline inside body copy to describe actual conditions. The look is closer to a printed journal than a telehealth site.
+- **Copy & voice** — Witty and irreverent but grounded — the tagline is "We love all types". Humour as a way to make an uncomfortable topic discussable.
+- **Why it matters** — The best answer in this collection to "how do you show that a formula is personalised without a photo of a bottle?" You show the person, then annotate them with the variables. Those little condition tags are the entire product story in one grid.
+- **Build** — You can borrow the annotation device immediately — it is plain HTML positioned over an image. The custom icon set is the real investment. Note the brand is now gender-neutral and merged from Ro's men's and women's lines, which is a positioning lesson as much as a design one.
+- **Awards & signals** — Identity and brand strategy by Pentagram
+- **Stack** — Next.js, Pentagram identity system, Colour-coded condition tags, Custom skin cross-section icons, Documentary photography
+- **Links** — [Live site](https://ro.co/derm) · [Pentagram case study](https://www.pentagram.com/work/ro-derm)
+
+## 13 — Dermatica  **`CLINICAL`**
+
+*A bespoke typeface built from scientific footnoting*
+
+**UK · London, England — HeliosX Group; typeface with Brownfox · Shopify + Next.js · 2023 rebrand**
+
+![Dermatica](assets/img/dermatica.png)
+*product — Product range photography — the pastel condition-coded packaging. Not a UI capture.*
+
+- **Motion & interaction** — Quiet and typographic. The footer, the consultation flow and the automated emails all share one rhythm. Interest comes from layout confidence (ample negative space) rather than from anything moving.
+- **Art direction** — The strongest typographic answer in the clinical set. A diamond logo formation increasing in size left to right — "how Dermatica sees skin differently, bringing conditions into clarity and focus". The custom typeface is derived from the footnoting layouts of scientific journals: designed for large amounts of information and annotation, bold and precise at display size with softened ink traps. Four explicit photography modes — customers, skin conditions (zoomed, celebrating diversity), products shot top-down "as if under a microscope", and the team.
+- **Copy & voice** — Clinical but softer. The four art-direction modes are essentially a copy strategy too: each audience gets a different register.
+- **Why it matters** — The most rigorous example of design system as medical credibility. Where Curology went warm and illustrated, Dermatica went precise and typographic — and both work. The lesson: pick one and commit, because the middle ground reads as generic. Flagship finding for anyone building a prescription service.
+- **Build** — The typeface is the whole brand; everything else is a grid. Worth noting commercially: Dermatica announced it is closing US operations in December 2026 while continuing in the UK — a reminder that design quality and market fit are separate problems.
+- **Awards & signals** — Bespoke typeface "Dermatica Formular" with Brownfox
+- **Stack** — Shopify, Next.js, Bespoke typeface (Formular, Brownfox), Diamond logo system, Four defined art-direction modes
+- **Links** — [Live site](https://dermatica.com) · [Identity case study](https://houseofhoosain.co/project/dermatica)
+
 ---
 
 # Tier 2 — strong, and instructive
 
-## 11 — Garoa Skincare
+## 14 — Garoa Skincare
 
 *The e-commerce course project that became an award magnet*
 
@@ -216,7 +270,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — GLSL shaders, GSAP, Express, Parallax, Overlay menu, Custom cursor
 - **Links** — [Awwwards entry](https://www.awwwards.com/sites/garoa-skincare) · [Designer breakdown](https://dribbble.com/shots/15302052-Garoa-site-is-now-live)
 
-## 12 — Topicals
+## 15 — Topicals
 
 *Chronic skin conditions, art-directed into something you want to look at*
 
@@ -234,13 +288,13 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify Plus, Editorial layout system, Community UGC, Animation layer
 - **Links** — [Live site](https://mytopicals.com) · [ecomm.design entry](https://ecomm.design/site/topicals/)
 
-## 13 — Dieux Skin
+## 16 — Dieux Skin
 
 *Science communication as the interface*
 
 **North America · USA — Charlotte Palermino & Joyce de Lemos · Shopify · 2026**
 
-![Dieux Skin](assets/img/dieux.webp)
+![Dieux Skin](assets/img/dieux.jpg)
 *screenshot — Homepage capture via Designed by Stella.*
 
 - **Motion & interaction** — Restrained reveal-on-scroll, long line-length typography, and a deliberate lack of gimmick. The "movement" is hierarchy: oversized claims, tiny footnotes.
@@ -252,7 +306,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Editorial type system (WS/Stella), Education CMS, Subtle scroll reveals
 - **Links** — [Live site](https://www.dieuxskin.com) · [Design credit](https://www.designedbystella.com/dieux)
 
-## 14 — Gisou
+## 17 — Gisou
 
 *Honey as a whole visual world, with cinematic product film*
 
@@ -270,7 +324,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify Plus, Full-bleed video, Editorial seasonal campaigns, Product film
 - **Links** — [Live site](https://gisou.com)
 
-## 15 — rhode
+## 18 — rhode
 
 *Monochrome minimalism at billion-dollar scale*
 
@@ -288,7 +342,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Editorial product galleries, Scroll-linked reveals, Minimal JS
 - **Links** — [Live site](https://www.rhodeskin.com)
 
-## 16 — Glow Recipe
+## 19 — Glow Recipe
 
 *Fruit-colour system + quiz logic = playful K-beauty conversion*
 
@@ -306,13 +360,13 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify Plus, Quiz engine, Ingredient storytelling modules, Motion accents
 - **Links** — [Live site](https://www.glowrecipe.com)
 
-## 17 — Tower 28 Beauty
+## 20 — Tower 28 Beauty
 
 *Bright LA colour on eczema-safe formulas*
 
 **North America · Los Angeles, USA — Amy Liu · Shopify · 2026**
 
-![Tower 28 Beauty](assets/img/tower28.png)
+![Tower 28 Beauty](assets/img/tower28.jpg)
 *screenshot — Site capture via Siteinspire.*
 
 - **Motion & interaction** — Colour-block sections that slide, shade swatches with tactile hover, and campaign imagery that scrolls with a light parallax. Friendly, not flashy.
@@ -324,7 +378,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Colour-led merchandising, Editorial campaigns, Motion accents
 - **Links** — [Live site](https://www.tower28beauty.com) · [Siteinspire entry](https://www.siteinspire.com/website/11786-tower-28-beauty)
 
-## 18 — Starface World
+## 21 — Starface World
 
 *Yellow stickers, lowercase voice, and a $90M category*
 
@@ -342,7 +396,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Sticker/collectible merchandising, Community UGC, Playful micro-copy
 - **Links** — [Live site](https://starface.world)
 
-## 19 — Nécessaire
+## 22 — Nécessaire
 
 *Restraint as luxury — body care with an ingredient list*
 
@@ -360,7 +414,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Typography-first PDPs, Ingredient tables, Minimal motion
 - **Links** — [Live site](https://necessaire.com)
 
-## 20 — Susanne Kaufmann
+## 23 — Susanne Kaufmann
 
 *Alpine minimalism on a Shopify Plus chassis*
 
@@ -378,7 +432,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify Plus, Bespoke theme, Typographic grid, Slow reveals
 - **Links** — [Live site](https://www.susannekaufmann.com) · [CSSDA entry](https://www.cssdesignawards.com/sites/susanne-kaufmann/38441/)
 
-## 21 — Abel
+## 24 — Abel
 
 *Scent turned into a scrollable atmosphere*
 
@@ -396,7 +450,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Full-bleed film, Scent-note storytelling, Slow reveals
 - **Links** — [Live site](https://abelodor.com) · [Studio case study](https://www.buildinamsterdam.com/case/abel-vita-odor)
 
-## 22 — TWYG
+## 25 — TWYG
 
 *A single hero ingredient, built into a scientific mythos*
 
@@ -414,7 +468,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Skin-analysis quiz, Brand system, Modular merchandising
 - **Links** — [Live site](https://twygskincare.com) · [Branding case study](https://bpando.org/2024/02/27/luxury-skincare-branding-packagin-twyg-by-seachange/)
 
-## 23 — Epara
+## 26 — Epara
 
 *Luxury African botanicals, formulated for melanin-rich skin*
 
@@ -432,7 +486,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Video texture modules, Editorial PDPs, Skin-guide CMS
 - **Links** — [Live site](https://www.eparaskincare.com)
 
-## 24 — Erly
+## 27 — Erly
 
 *Letters that melt into each other, because the product is compounded*
 
@@ -448,11 +502,100 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, E-commerce development: Baggy, Custom wordmark animation, Serum-blending configurator
 - **Links** — [Live site](https://itserly.com) · [Identity case study](https://lottanieminen.com/index/erly)
 
+## 28 — Skin + Me  **`CLINICAL`**
+
+*The object is the interface — a doser that clicks out one measured dose*
+
+**UK · London, England — founded 2018 with UK consultant dermatologists · Shopify · 2018 → 2026**
+
+![Skin + Me](assets/img/skin-and-me.jpg)
+*product — The Daily Doser photographed in hand, with the patient's name handwritten on the tube. Brand photography, not a UI capture.*
+
+- **Motion & interaction** — The motion budget went into a physical object instead of the page. The "twist-and-click" Daily Doser dispenses a measured dose and has a counter that moves down each use. On-site, the movement is a clean numbered consultation flow and a monthly-check-in rhythm.
+- **Art direction** — Warm yellow and off-white. Product as hero — the tube is photographed like a cosmetic, not a medicine, even though it contains tretinoin. The patient's own name on the tube is the entire personalisation story, told without a single dashboard.
+- **Copy & voice** — Direct and slightly indignant on the customer's behalf: "With just 650 dermatologists in the UK, it's both difficult and expensive to get the personalised expert advice your skin needs." Then the cost comparison table — £250 a visit versus £29.99 a month.
+- **Why it matters** — The most copyable idea in this cluster, and the cheapest: put the person's name on the thing. Skin + Me makes a prescription feel like a gift to yourself rather than a medical device. For a Nigerian brand, the equivalent move is naming the regimen after the customer and shipping it in packaging worth photographing.
+- **Build** — A worked example of "democratising dermatology" as an actual argument rather than a slogan — the price-comparison table is doing heavy lifting and costs nothing to build.
+- **Awards & signals** — Who What Wear Best Serum 2023 · Best In Class, Skin Category
+- **Stack** — Shopify, Named Daily Doser device, Aluminium tube with counter, Free consultation flow, Subscription pharmacy integration
+- **Links** — [Live site](https://www.skinandme.com)
+
+## 29 — Agency  **`CLINICAL`**
+
+*Goodbye yellow, hello green — a clinical brand that let itself be rebranded*
+
+**North America · San Francisco, USA — Curology's sister brand for skin ageing · Next.js · 2021 → 2026 rebrand**
+
+![Agency](assets/img/agency.jpg)
+*product — Product range on agencyskin.com — sage green with gold caps. Brand photography, not a UI capture.*
+
+- **Motion & interaction** — Calm and product-led. The interesting motion is conceptual: the formula strength increases over time via check-ins before each shipment, so the interface has to communicate progress without a progress bar.
+- **Art direction** — A recent full rebrand — "goodbye yellow, hello green" — sage green and gold, serif wordmark, packaging that photographs like a luxury skincare line rather than a prescription. Deliberately older-skewing than Curology: the target is 40-54, and the art direction dresses accordingly.
+- **Copy & voice** — Framed around ageing rather than fixing: "skin as it ages", skin longevity, perimenopause. A notably un-panicked register for an anti-ageing brand.
+- **Why it matters** — The most useful precedent for treating a mature customer as a design problem rather than a demographic to patronise. Also worth studying as a corporate decision: the brand changed its entire colour system and moved domains — and survived it.
+- **Build** — Shares a medical practice with Curology but not a visual language, which is the right call: one operation, two audiences, two systems. The gold caps are doing a lot of the "this is a treat" work.
+- **Awards & signals** — People Best New Launches 2026 (Skin Smoothing Booster)
+- **Stack** — Next.js, Contentful + Next/Image, Gold-capped packaging system, Provider check-in flow, Strength-titration model
+- **Links** — [Live site](https://agencyskin.com) · [Curology vs Agency (brand architecture)](https://support.agencyskin.com/en_us/what-is-the-difference-between-curology-and-agency-S196X3u3u)
+
+## 30 — Musely  **`CLINICAL`**
+
+*A diagnostic that opens with actual photographs of skin conditions*
+
+**North America · Silicon Valley, USA — founded by Jack Jia; pivoted to dermatology 2019 · Custom · 2019 → 2026**
+
+![Musely](assets/img/musely.webp)
+*screenshot — The concern-selection step of the diagnostic — real skin photography per condition. Live UI capture.*
+
+- **Motion & interaction** — Almost none, and correctly so. The diagnostic is an expandable accordion of concerns; the only motion is panels opening and a progress state. Everything else is a still, high-resolution photograph of a condition.
+- **Art direction** — Editorial serif ("What are your top concerns?" set in a high-contrast serif), taupe and bone, thin rules. Restrained to the point of blankness — which makes the photographs land. The brand mark is a single letterform inside a filled circle.
+- **Copy & voice** — Clinical and matter-of-fact. Concerns are named precisely — melasma, sun/age spots, freckles, acne scars — rather than euphemised into "dark spots" alone. The literal naming is the trust signal.
+- **Why it matters** — The single best lesson for a Nigerian hyperpigmentation brand: show the condition, name it precisely, and let people point at their own skin. Musely opens its funnel with photographs of melasma and acne scarring rather than with a smiling model. That is braver and more useful than any amount of "confidence" copy — and melasma is a far larger market in Lagos than in Silicon Valley.
+- **Build** — The diagnostic is a plain accordion. The cost is the clinical photography library, and it is worth it. Note: board-certified dermatologists review within one day, and that promise is on the page.
+- **Awards & signals** — 40+ prescription formulations · Board-certified dermatologists only
+- **Stack** — Custom e-commerce, Concern-led diagnostic, 503A compounding pharmacy, eNurse messaging
+- **Links** — [Live site](https://musely.com)
+
+## 31 — Typology  **`CLINICAL`**
+
+*Radical transparency, executed as radical restraint*
+
+**Europe · Paris, France — founded 2019 by Ning Li; identity by Shaz Madani Studio · Custom + app · 2019 → 2026**
+
+![Typology](assets/img/typology.jpg)
+*screenshot — Bestsellers section of the live site — near-monochrome product grid. Live UI capture.*
+
+- **Motion & interaction** — Very little. The movement is the product grid reordering and the diagnostic stepping forward. Restraint is the brand: near-monochrome, one warm accent, no illustration, no gradient, no ornament.
+- **Art direction** — London studio Shaz Madani designed the identity: Post Grotesk logotype, Lettera for product detail, black and white with a single warm accent. Products are organised by ingredient rather than by category, which is a navigation decision that doubles as a philosophy statement.
+- **Copy & voice** — Short ingredient lists as the pitch — the "9-Ingredient Face Moisturiser" names its own formula length. Every product explains what is in it and why. Ning Li's founding story is blunt: he went to a pharmacy for his daughter's eczema, found 100 indistinguishable options, and read an ingredient list that scared him.
+- **Why it matters** — The clearest demonstration that "transparency" is a design system, not a values page. Most brands claim honesty in an About section; Typology proves it by making the ingredient count the product name. If a brand cannot compress its claim into the product naming, the claim is not real yet.
+- **Build** — Note the discipline of dropping a marketing team entirely — "we want the product to come straight from the lab to the customer, with a very minimal, standardized design." The diagnostic is a four-minute quiz, not a medical assessment; it is included here as the OTC end of the same spectrum as acniret.com.
+- **Awards & signals** — B Corp and PETA certified · France's leading online skincare brand by 2023
+- **Stack** — Custom DTC stack, Four-minute skin diagnostic, Post Grotesk + Lettera, Ingredient-led navigation, Companion iOS app
+- **Links** — [Live site](https://typology.com) · [Identity notes](https://fontsinuse.com/uses/40349/typology-skincare-identity)
+
+## 32 — Renude  **`CLINICAL`**
+
+*A diagnostic that behaves like a clinician, not a quiz*
+
+**UK · London, England — founded by Pippa Harman (cosmetic scientist) and Catherine Nisson (data scientist) · Custom · 2020 → 2026**
+
+*image — No reliable visual capture available — described from the live product only.*
+
+- **Motion & interaction** — Low-key. The interest is in the feedback loop: upload photos, watch parameters resolve, then a human aesthetician writes the routine. Progress states and check-ins carry the interface.
+- **Art direction** — Clean clinical-neutral with photography of real skin at real ages. The consumer product is deliberately unglamorous — the aesthetician relationship is the luxury, not the art direction.
+- **Copy & voice** — Evidence-forward and specific: "analyses 32 skin parameters", "built on 4M+ data points", "bias-mitigated data set… inclusive results across every skin tone and type". The bias claim is the most interesting line on the site.
+- **Why it matters** — The most directly relevant model for acniret.com: AI pre-analysis, then a named human professional, then a check-in cadence every three months. It also names the thing Nigerian clinical brands should be shouting about — training data that actually represents dark skin tones — and treats it as a product feature rather than an afterthought.
+- **Build** — Two businesses in one: a consumer consultation service and a white-label plugin for other brands. The white-label side is worth noting if the goal is to build infrastructure rather than another brand.
+- **Awards & signals** — Award-winning AI skin analysis · Deployed with Cult Beauty, Rodial, Barefaced, Ella & Jo
+- **Stack** — Custom web app, Computer-vision skin analysis (32 parameters), White-label B2B plugin, Aesthetician messaging, Harley Street dermatologist validation
+- **Links** — [Consumer service](https://renude.co/pages/for-consumers) · [B2B platform](https://renude.co)
+
 ---
 
 # Tier 3 — worth a look on purpose
 
-## 25 — Haeckels
+## 33 — Haeckels
 
 *Seaweed from Margate, designed like a field station*
 
@@ -470,7 +613,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Editorial journal, Field-photography system, Minimal motion
 - **Links** — [Successor brand (live)](https://www.dulcie.world) · [Art-direction concept](https://dribbble.com/shots/14906136-Haeckels-Website-Design-Concept)
 
-## 26 — ORÍKÌ
+## 34 — ORÍKÌ
 
 *Lagos spa empire, farm-to-skin, on a Shopify base*
 
@@ -488,7 +631,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Carousel merchandising, Currency conversion widget, Spa booking
 - **Links** — [Live site](https://www.orikigroup.com)
 
-## 27 — DANG! Lifestyle
+## 35 — DANG! Lifestyle
 
 *Nigerian DTC at scale — conversion-first, personality-forward*
 
@@ -506,7 +649,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — E-commerce storefront, Consultation booking, Blog content engine, Referral programme
 - **Links** — [Live site](https://danglifestyle.co)
 
-## 28 — House of Coco
+## 36 — House of Coco
 
 *Clinical minimalism for African skin, Lagos-made*
 
@@ -524,7 +667,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Product-grid merchandising, Review widgets, Concern-led categories
 - **Links** — [Live site](https://houseofcocong.com)
 
-## 29 — R&R Skincare (R&R Luxury)
+## 37 — R&R Skincare (R&R Luxury)
 
 *Shea from the "Tree of Life", styled as heritage beauty*
 
@@ -540,7 +683,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Bundle merchandising, Scent-led variants, Minimal motion
 - **Links** — [Live site](https://randrluxurynigeria.com)
 
-## 30 — Arami Essentials
+## 38 — Arami Essentials
 
 *Modern bodycare designed for repetition*
 
@@ -558,7 +701,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — WordPress, WooCommerce, Campaign slider, Instagram rail, Refill programme
 - **Links** — [Live site](https://aramiessentials.com)
 
-## 31 — LIHA Beauty
+## 39 — LIHA Beauty
 
 *Yoruba ritual, quintessentially British*
 
@@ -576,7 +719,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Botanical photography, Slow-living editorial, Minimal motion
 - **Links** — [Live site](https://lihabeauty.com)
 
-## 32 — Hanahana Beauty
+## 40 — Hanahana Beauty
 
 *Shea butter with the cooperative in the frame*
 
@@ -594,12 +737,14 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Supply-chain storytelling, Grid merchandising, Minimal motion
 - **Links** — [Live site](https://hanahanabeauty.com)
 
-## 33 — Dulcie
+## 41 — Dulcie
 
 *Seaweed from Margate, compostable packaging, editorial journal*
 
 **UK · Margate, England — Dom Bridges (Haeckels successor) · Shopify · 2026**
 
+![Dulcie](assets/img/dulcie.jpg)
+*product — Product photography from dulcie.world — the compostable soap blocks. Not a UI capture.*
 
 - **Motion & interaction** — Magazine pacing: long columns, image pairs, and a journal with real articles. Motion is almost absent, and the site is better for it.
 - **Art direction** — Seaweed specimen shots, lab glass, dune light. Branding by the same coastal-design vocabulary as Haeckels.
@@ -610,7 +755,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Long-form journal, Lab photography, Editorial grids
 - **Links** — [Live site](https://www.dulcie.world)
 
-## 34 — MILU
+## 42 — MILU
 
 *Dutch K-beauty, pastel and playful — with a caveat*
 
@@ -629,7 +774,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — Shopify, Quiz, Ingredient tabs, Illustration system, Slide-out cart
 - **Links** — [Awwwards archive](https://www.awwwards.com/sites/milu-skincare)
 
-## 35 — YOLU
+## 43 — YOLU
 
 *Night-care beauty staged as a nebula reflected in water*
 
@@ -645,7 +790,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — WordPress, Bespoke theme, Starfield / nebula visuals, Broken-grid layout, Scroll-linked video
 - **Links** — [Live site](https://yolu.jp)
 
-## 36 — Skinfinity Cosmetics
+## 44 — Skinfinity Cosmetics
 
 *A 2018 WebGL/scroll pioneer that now reads as dated*
 
@@ -663,6 +808,42 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — WebGL, Scroll animations, Full-screen transitions, Pre-rendered product sequences
 - **Links** — [CSSDA entry](https://www.cssdesignawards.com/sites/skinfinity-cosmetics/33832/) · [CSS Winner entry](https://www.csswinner.com/details/skinfinity-cosmetics/12991)
 
+## 45 — Hims  **`CLINICAL`**
+
+*Condition cards instead of a nav bar — the catalogue as the homepage*
+
+**North America · San Francisco, USA — founded 2017; acquired Apostrophe for $190M in 2021 · Custom · 2017 → 2026**
+
+![Hims](assets/img/hims.jpg)
+*screenshot — Live homepage — oversized two-tone headline and the condition-card grid with 3D objects.*
+
+- **Motion & interaction** — Restrained but expensive: small 3D objects (a blue gel capsule, an amber bottle, a blister pack) rendered with soft shadows, sitting inside otherwise flat cards. They rotate or settle on hover. No page-wide choreography.
+- **Art direction** — Two-tone oversized sans headline — one line in blue, the next in black — then a grid of pale cards. The whole page is a routing decision: "Have better sex / Lose weight / Regrow hair / Boost testosterone / Tackle anxiety / Get smooth skin". Six conditions, six cards, one search.
+- **Copy & voice** — Blunt, low-shame, benefit-first. No clinical language in the navigation at all.
+- **Why it matters** — Included as the counter-example, not the model. Hims proves a telehealth homepage can convert by being a router rather than a story — and it is also a warning: the page sells outcomes, not care. A clinical brand competing on trust should study what Hims deliberately leaves out.
+- **Build** — The condition-card pattern is trivially cheap to build and ruthlessly effective for paid traffic. Note the cautionary history: Hims bought Apostrophe for $190M, then shut the standalone brand down in 2025 to "simplify" — the teledermatology niche proved smaller than the acquisition price implied.
+- **Awards & signals** — Acquired Apostrophe (2021) and folded it in by 2025
+- **Stack** — Custom React, 3D product renders, Condition-card homepage, Micro-3D pill objects, Subscription pharmacy
+- **Links** — [Live site](https://www.hims.com) · [On the Apostrophe shutdown](https://wwd.com/beauty-industry-news/wellness/prescription-skincare-teledermatology-evolution-1237026550/)
+
+## 46 — Uncover Skincare  **`CLINICAL`**
+
+*K-beauty formulation meets African botanicals — with a quiz in front of it*
+
+**Pan-African · Nairobi, Kenya — founded 2020 by Sneha Mehta and Jade Oyateru; active in Nigeria · WooCommerce · 2020 → 2026**
+
+![Uncover Skincare](assets/img/uncover.webp)
+*photo — Brand campaign photography — four hands holding the colour-coded cartons. Not a UI capture.*
+
+- **Motion & interaction** — Standard WooCommerce motion: slider, hover states, a quiz that steps through questions. Nothing choreographed, and the sliders are the weakest part of the page.
+- **Art direction** — The most confident colour system of any African skincare brand: acid teal, violet, magenta and orange cartons, each with a fine-line face illustration. The colour coding is doing real work — it maps to concern, not to product line.
+- **Copy & voice** — Skin-first and body-positive — "Learn Your Skin. Love Your Skin", and the sunscreen pitch that acknowledges the actual problem: no white cast. The Glow Glossary is a genuine content play rather than an SEO afterthought.
+- **Why it matters** — The most relevant African comparator for this brief, and the clearest gap. Uncover has the right strategy — quiz, consultation, ingredient story, concern-led colour — sitting on a WooCommerce theme that cannot carry it. The brand deserves the Curology treatment; the platform is holding it back.
+- **Build** — WooCommerce plus a quiz plugin. The single highest-leverage upgrade would be replacing the hero sliders with one designed scroll sequence and giving the cartons a proper art-directed shoot. Note that Uncover entered Nigeria in 2023, so it is a direct competitor to the Lagos brands in this file.
+- **Awards & signals** — $1.5M raised · 170,000+ digital audience · Manufactured in South Korea, formulated for African skin
+- **Stack** — WordPress + WooCommerce, Skin Quiz, Bookable esthetician consultations, WhatsApp ordering, Glow Glossary content hub
+- **Links** — [Live site](https://uncover.co.ke) · [Skin quiz](https://uncoverskincare.co/skinquiz/)
+
 ---
 
 # Verification notes
@@ -670,8 +851,10 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Garoa Skincare** — multi-award winner whose live site returns HTTP 500; the award entry is the archive.
 - **MILU** — meetmilu.com no longer serves the award-winning store; the Awwwards capture remains.
 - **Haeckels** — haeckels.co.uk now resolves to **Dulcie**, the successor brand from the same founder.
+- **Dermatica** — closing US operations December 2026, continuing in the UK.
+- **Apostrophe** — acquired by Hims & Hers for a reported $190M in 2021, shut down March 2025. Excluded as a live site.
 - **TrueKind** — listed as Webflow in galleries, but its Prismic `_ipx` asset paths show a Next.js + Prismic build.
 
 # Sources
 
-Awwwards, CSS Design Awards, CSS Winner, Siteinspire, Lapa Ninja, ecomm.design, Httpster, Narrow Labs, Nice People, Hervé Studio, Build in Amsterdam, Lotta Nieminen, Seachange, plus every brand live site. All links verified December 2026.
+Awwwards, CSS Design Awards, CSS Winner, Siteinspire, Lapa Ninja, ecomm.design, Httpster, Narrow Labs, Nice People, Pentagram, Gretel, Brownfox, Herve Studio, Build in Amsterdam, Lotta Nieminen, Seachange, plus every brand live site. All links verified December 2026.
