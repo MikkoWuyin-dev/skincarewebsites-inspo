@@ -1,9 +1,9 @@
 # Skin in Motion
-## 46 skincare landing pages that actually move
+## 48 skincare landing pages that actually move
 
 A verified teardown of interactive skincare and beauty landing pages — benchmarked against [Honeydew](https://www.honeydew.com/), with African and Nigerian brands surfaced throughout and a clinical / assessment-led cluster adjacent to [acniret.com](https://www.acniret.com/).
 
-**46 pages · 11 Awwwards winners · 10 African/Nigerian · 10 clinical · Compiled December 2026.**
+**48 pages · 11 Awwwards winners · 12 African/Nigerian · 12 clinical · 18 countries · Compiled December 2026.**
 
 ---
 
@@ -13,7 +13,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *The African ritual edit, with the motion of a beauty campaign*
 
-**Pan-African · Minneapolis, USA — Nigerian founder (Christina Funke Tegbe) · Shopify · 2025 refresh**
+**Pan-African · United States · Minneapolis, USA — Nigerian founder (Christina Funke Tegbe) · Shopify · 2025 refresh**
 
 ![54 Thrones](assets/img/54thrones.jpg)
 *product — Brand product photography — the live site's motion is not capturable as a still.*
@@ -32,7 +32,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Donkey milk, Greek myth, and 3D product theatre inside a Shopify cart*
 
-**Europe · Italy (Aletheia Pharma) — by Protocolli Creativi · Shopify · 2026**
+**Europe · Italy · Italy (Aletheia Pharma) — by Protocolli Creativi · Shopify · 2026**
 
 ![Nymphai Cosmetics](assets/img/nymphai.jpg)
 *design — Site capture via CSS Design Awards entry.*
@@ -44,13 +44,13 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Build** — Proves 3D belongs in e-commerce when it replaces a product gallery rather than decorating a hero. Expect a heavy asset budget; pair WebGL with a static poster fallback and honour prefers-reduced-motion.
 - **Awards & signals** — Awwwards Honorable Mention — 21 Jun 2026 · Orpetron SOTD — 12 Jun 2026 · CSSDA — WebGL / animated
 - **Stack** — Shopify, GSAP, Three.js / WebGL, Custom cursor, Blender assets
-- **Links** — [Live site](https://nymphaicosmetics.com) · [Awwwards entry](https://www.awwwards.com/sites/beauty-in-stem) · [CSSDA entry](https://www.cssdesignawards.com/sites/nymphai-cosmetics/49537/)
+- **Links** — [Live site](https://nymphaicosmetics.com) · [Awwwards entry](https://www.awwwards.com/sites/nymphai-cosmetics) · [CSSDA entry](https://www.cssdesignawards.com/sites/nymphai-cosmetics/49537/)
 
 ## 03 — Beauty in STEM
 
 *Clinical Korean skincare told as an editorial slow-burn*
 
-**Europe · Ukraine — by Olha Lazarieva & Max Milkin · Shopify · 2026**
+**Europe · Ukraine · Ukraine — by Olha Lazarieva & Max Milkin · Shopify · 2026**
 
 ![Beauty in STEM](assets/img/beauty-in-stem.jpg)
 *design — Landing-page capture via Lapa Ninja.*
@@ -69,7 +69,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *A Paris pop-up rebuilt as a navigable paper-cut world*
 
-**Europe · France — Hervé Studio (Paris) · Next.js · 2025** · status: case-study
+**Europe · France · France — Hervé Studio (Paris) · Next.js · 2025** · status: case-study
 
 ![Pop-up 10 ans la Rosée](assets/img/la-rosee.jpg)
 *design — Case-study capture of the digital twin.*
@@ -88,7 +88,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *3D-rendered products choreographed by the scroll*
 
-**Europe · Kosovo / EU — designed by Enis Presheva III · Webflow · 2024** · status: intermittent
+**Europe · Kosovo · Kosovo / EU — designed by Enis Presheva III · Webflow · 2024** · status: intermittent
 
 ![CREMERI](assets/img/cremeri.png)
 *design — Header-on-scroll element from the Awwwards entry.*
@@ -107,7 +107,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *An 8.8/10 animation score — loader, page transitions, micro-interactions*
 
-**Asia-Pacific · Mumbai, India — by Abhishek Jha · Next.js · 2025**
+**Asia-Pacific · India · Mumbai, India — by Abhishek Jha · Next.js · 2025**
 
 ![TrueKind](assets/img/truekind.jpg)
 *screenshot — Full-page capture via Lapa Ninja.*
@@ -126,7 +126,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *The landing page performs the product — a face scan you can watch*
 
-**Europe · Estonia / UK — by Sergei Terno & Viacheslav Barinov · Framer · 2024–2025**
+**Europe · Estonia · Estonia / UK — by Sergei Terno & Viacheslav Barinov · Framer · 2024–2025**
 
 ![Lóvi](assets/img/lovi.jpg)
 *screenshot — Homepage capture via Narrow Labs.*
@@ -145,7 +145,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *The benchmark — sticky scroll chapters for conditions and treatments*
 
-**North America · USA — dermatology telehealth · Webflow · 2026** · status: benchmark
+**North America · United States · USA — dermatology telehealth · Webflow · 2026** · status: benchmark
 
 ![Honeydew](assets/img/honeydew.webp)
 *hero — The site's own published preview image.*
@@ -163,7 +163,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Safou oil, Congolese heritage, French formulation — quietly award-winning*
 
-**Pan-African · France / UK — Congolese founder (Thérèse M'Boungoubaya) · Shopify · 2025**
+**Pan-African · France · France / UK — Congolese founder (Thérèse M'Boungoubaya) · Shopify · 2025**
 
 ![KOBA Skincare](assets/img/koba.jpg)
 *product — Retail product photography — not the site UI.*
@@ -182,7 +182,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Stress care for every hood — the boldest art direction in the set*
 
-**North America · Atlanta, USA — Black-owned, by Nice People · WordPress + Shopify · 2024**
+**North America · United States · Atlanta, USA — Black-owned, by Nice People · WordPress + Shopify · 2024**
 
 ![Deon Libra](assets/img/deon-libra.webp)
 *screenshot — Homepage capture via Httpster.*
@@ -200,7 +200,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Custom prescription formula, wrapped in a rebrand that made science feel warm*
 
-**North America · San Francisco, USA — founded by Dr. David Lortscher; 2022 identity by Gretel · Next.js · 2022 rebrand**
+**North America · United States · San Francisco, USA — founded by Dr. David Lortscher; 2022 identity by Gretel · Next.js · 2022 rebrand**
 
 ![Curology](assets/img/curology.jpg)
 *screenshot — Full-page capture via ecomm.design — the live homepage, top to footer.*
@@ -218,7 +218,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Condition tags, skin cross-sections, and a gender-neutral clinic*
 
-**North America · New York, USA — identity by Pentagram · Next.js · 2022 → 2026**
+**North America · United States · New York, USA — identity by Pentagram · Next.js · 2022 → 2026**
 
 ![Ro Derm](assets/img/ro-derm.jpg)
 *design — Pentagram brand-identity photography — a patient portrait overlaid with the colour-coded condition tags. Identity work, not a UI capture.*
@@ -236,7 +236,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *A bespoke typeface built from scientific footnoting*
 
-**UK · London, England — HeliosX Group; typeface with Brownfox · Shopify + Next.js · 2023 rebrand**
+**UK · United Kingdom · London, England — HeliosX Group; typeface with Brownfox · Shopify + Next.js · 2023 rebrand**
 
 ![Dermatica](assets/img/dermatica.png)
 *product — Product range photography — the pastel condition-coded packaging. Not a UI capture.*
@@ -258,7 +258,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *The e-commerce course project that became an award magnet*
 
-**South America · Brazil — Bruno Arizio (design) & Victor Work (build) · Custom (Express + GLSL) · 2021** · status: offline
+**South America · Brazil · Brazil — Bruno Arizio (design) & Victor Work (build) · Custom (Express + GLSL) · 2021** · status: offline
 
 
 - **Motion & interaction** — Shader-driven image distortion on hover, a full-screen overlay menu, gallery transitions between products, and scroll-bound GLSL texture warps. A "shopping cart" treated as a designed surface.
@@ -274,7 +274,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Chronic skin conditions, art-directed into something you want to look at*
 
-**North America · Los Angeles, USA — Black-owned (Olamide Olowe) · Shopify · 2025**
+**North America · United States · Los Angeles, USA — Black-owned (Olamide Olowe) · Shopify · 2025**
 
 ![Topicals](assets/img/topicals.jpg)
 *screenshot — Homepage capture via ecomm.design.*
@@ -292,7 +292,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Science communication as the interface*
 
-**North America · USA — Charlotte Palermino & Joyce de Lemos · Shopify · 2026**
+**North America · United States · USA — Charlotte Palermino & Joyce de Lemos · Shopify · 2026**
 
 ![Dieux Skin](assets/img/dieux.jpg)
 *screenshot — Homepage capture via Designed by Stella.*
@@ -310,7 +310,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Honey as a whole visual world, with cinematic product film*
 
-**Europe · Netherlands — founded by Negin Mirsalehi · Shopify Plus · 2026**
+**Europe · Netherlands · Netherlands — founded by Negin Mirsalehi · Shopify Plus · 2026**
 
 ![Gisou](assets/img/gisou.png)
 *product — Product photography from the brand's own storefront.*
@@ -328,7 +328,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Monochrome minimalism at billion-dollar scale*
 
-**North America · USA — Hailey Bieber (acquired by e.l.f. Beauty, 2025) · Shopify · 2026**
+**North America · United States · USA — Hailey Bieber (acquired by e.l.f. Beauty, 2025) · Shopify · 2026**
 
 ![rhode](assets/img/rhode.png)
 *product — Product photography from the brand's storefront.*
@@ -346,7 +346,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Fruit-colour system + quiz logic = playful K-beauty conversion*
 
-**North America · USA — founded by Sarah Lee & Christine Chang · Shopify Plus · 2026**
+**North America · United States · USA — founded by Sarah Lee & Christine Chang · Shopify Plus · 2026**
 
 ![Glow Recipe](assets/img/glow-recipe.jpg)
 *product — Product photography (Fruit Babies set).*
@@ -364,7 +364,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Bright LA colour on eczema-safe formulas*
 
-**North America · Los Angeles, USA — Amy Liu · Shopify · 2026**
+**North America · United States · Los Angeles, USA — Amy Liu · Shopify · 2026**
 
 ![Tower 28 Beauty](assets/img/tower28.jpg)
 *screenshot — Site capture via Siteinspire.*
@@ -382,7 +382,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Yellow stickers, lowercase voice, and a $90M category*
 
-**North America · USA — Julie Schott & Brian Bordainick · Shopify · 2026**
+**North America · United States · USA — Julie Schott & Brian Bordainick · Shopify · 2026**
 
 ![Starface World](assets/img/starface.jpg)
 *photo — Editorial review photography — not the site UI.*
@@ -400,7 +400,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Restraint as luxury — body care with an ingredient list*
 
-**North America · USA — Randi Christiansen & Nick Axelrod · Shopify · 2026**
+**North America · United States · USA — Randi Christiansen & Nick Axelrod · Shopify · 2026**
 
 ![Nécessaire](assets/img/necessaire.webp)
 *product — Product photography from a retailer listing.*
@@ -418,7 +418,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Alpine minimalism on a Shopify Plus chassis*
 
-**Europe · Bezau, Austria — Bregenzer Forest · Shopify Plus · 2026**
+**Europe · Austria · Bezau, Austria — Bregenzer Forest · Shopify Plus · 2026**
 
 ![Susanne Kaufmann](assets/img/susanne-kaufmann.jpg)
 *hero — The brand's own collection hero image.*
@@ -436,7 +436,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Scent turned into a scrollable atmosphere*
 
-**Asia-Pacific · New Zealand — designed by Studio Almond / Build in Amsterdam heritage · Shopify · 2025**
+**Asia-Pacific · New Zealand · New Zealand — designed by Studio Almond / Build in Amsterdam heritage · Shopify · 2025**
 
 ![Abel](assets/img/abel.jpg)
 *screenshot — Mobile shop capture via Build in Amsterdam.*
@@ -454,7 +454,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *A single hero ingredient, built into a scientific mythos*
 
-**Asia-Pacific · Aotearoa New Zealand — brand by Seachange · Shopify · 2025**
+**Asia-Pacific · New Zealand · Aotearoa New Zealand — brand by Seachange · Shopify · 2025**
 
 ![TWYG](assets/img/twyg.jpg)
 *photo — Packaging/branding photography — not the site UI.*
@@ -472,7 +472,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Luxury African botanicals, formulated for melanin-rich skin*
 
-**Pan-African · London, UK — Nigerian founder (Ozohu Adoh) · Shopify · 2026**
+**Pan-African · United Kingdom · London, UK — Nigerian founder (Ozohu Adoh) · Shopify · 2026**
 
 ![Epara](assets/img/epara.jpg)
 *photo — Editorial campaign photography — not the site UI.*
@@ -490,7 +490,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Letters that melt into each other, because the product is compounded*
 
-**North America · Austin, USA — identity by Lotta Nieminen, animation by Lars Högström · Shopify (Baggy) · 2025**
+**North America · United States · Austin, USA — identity by Lotta Nieminen, animation by Lars Högström · Shopify (Baggy) · 2025**
 
 
 - **Motion & interaction** — A custom wordmark whose letters melt and merge — a direct translation of stirring serum drops into moisturiser. The compounding idea is also the interaction model: pick a base, add serums, watch the mix resolve.
@@ -506,7 +506,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *The object is the interface — a doser that clicks out one measured dose*
 
-**UK · London, England — founded 2018 with UK consultant dermatologists · Shopify · 2018 → 2026**
+**UK · United Kingdom · London, England — founded 2018 with UK consultant dermatologists · Shopify · 2018 → 2026**
 
 ![Skin + Me](assets/img/skin-and-me.jpg)
 *product — The Daily Doser photographed in hand, with the patient's name handwritten on the tube. Brand photography, not a UI capture.*
@@ -524,7 +524,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Goodbye yellow, hello green — a clinical brand that let itself be rebranded*
 
-**North America · San Francisco, USA — Curology's sister brand for skin ageing · Next.js · 2021 → 2026 rebrand**
+**North America · United States · San Francisco, USA — Curology's sister brand for skin ageing · Next.js · 2021 → 2026 rebrand**
 
 ![Agency](assets/img/agency.jpg)
 *product — Product range on agencyskin.com — sage green with gold caps. Brand photography, not a UI capture.*
@@ -542,7 +542,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *A diagnostic that opens with actual photographs of skin conditions*
 
-**North America · Silicon Valley, USA — founded by Jack Jia; pivoted to dermatology 2019 · Custom · 2019 → 2026**
+**North America · United States · Silicon Valley, USA — founded by Jack Jia; pivoted to dermatology 2019 · Custom · 2019 → 2026**
 
 ![Musely](assets/img/musely.webp)
 *screenshot — The concern-selection step of the diagnostic — real skin photography per condition. Live UI capture.*
@@ -560,7 +560,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Radical transparency, executed as radical restraint*
 
-**Europe · Paris, France — founded 2019 by Ning Li; identity by Shaz Madani Studio · Custom + app · 2019 → 2026**
+**Europe · France · Paris, France — founded 2019 by Ning Li; identity by Shaz Madani Studio · Custom + app · 2019 → 2026**
 
 ![Typology](assets/img/typology.jpg)
 *screenshot — Bestsellers section of the live site — near-monochrome product grid. Live UI capture.*
@@ -578,9 +578,9 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *A diagnostic that behaves like a clinician, not a quiz*
 
-**UK · London, England — founded by Pippa Harman (cosmetic scientist) and Catherine Nisson (data scientist) · Custom · 2020 → 2026**
+**UK · United Kingdom · London, England — founded by Pippa Harman (cosmetic scientist) and Catherine Nisson (data scientist) · Custom · 2020 → 2026**
 
-*image — No reliable visual capture available — described from the live product only.*
+*None — No reliable visual capture available — described from the live product only.*
 
 - **Motion & interaction** — Low-key. The interest is in the feedback loop: upload photos, watch parameters resolve, then a human aesthetician writes the routine. Progress states and check-ins carry the interface.
 - **Art direction** — Clean clinical-neutral with photography of real skin at real ages. The consumer product is deliberately unglamorous — the aesthetician relationship is the luxury, not the art direction.
@@ -599,7 +599,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Seaweed from Margate, designed like a field station*
 
-**UK · Margate, England — founder Dom Bridges · Shopify · 2024 → 2026** · status: redirected
+**UK · United Kingdom · Margate, England — founder Dom Bridges · Shopify · 2024 → 2026** · status: redirected
 
 ![Haeckels](assets/img/haeckels-concept.jpg)
 *design — A Dribbble concept exploration — NOT the live site. Included as an art-direction reference only.*
@@ -617,7 +617,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Lagos spa empire, farm-to-skin, on a Shopify base*
 
-**Nigeria · Lagos, Nigeria — founded by Joycee Awojoodu · Shopify · 2026**
+**Nigeria · Nigeria · Lagos, Nigeria — founded by Joycee Awojoodu · Shopify · 2026**
 
 ![ORÍKÌ](assets/img/oriki.jpg)
 *hero — The brand's own wellness campaign image.*
@@ -635,7 +635,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Nigerian DTC at scale — conversion-first, personality-forward*
 
-**Nigeria · Lagos, Nigeria — founder Ifedayo Agoro · Shopify / WooCommerce-style DTC · 2026**
+**Nigeria · Nigeria · Lagos, Nigeria — founder Ifedayo Agoro · Shopify / WooCommerce-style DTC · 2026**
 
 ![DANG! Lifestyle](assets/img/dang.jpg)
 *photo — Retailer logo asset — not the site UI.*
@@ -653,7 +653,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Clinical minimalism for African skin, Lagos-made*
 
-**Nigeria · Lagos, Nigeria · Shopify · 2026**
+**Nigeria · Nigeria · Lagos, Nigeria · Shopify · 2026**
 
 ![House of Coco](assets/img/house-of-coco.jpg)
 *product — Product photography (retailer listing).*
@@ -671,12 +671,12 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Shea from the "Tree of Life", styled as heritage beauty*
 
-**Nigeria · Lagos, Nigeria — founder Valerie Obaze (2010) · Shopify · 2026**
+**Nigeria · Nigeria · Lagos, Nigeria — founder Valerie Obaze (2010) · Shopify · 2026**
 
 
 - **Motion & interaction** — Standard storefront motion: announcement bar, hover zoom, bundle cards. The storytelling lives in copy rather than choreography.
 - **Art direction** — Warm amber and cream, shea butter photography, essential-oil botanicals. Wholesome and tactile rather than clinical.
-- **Copy & voice** — Sourcing and ritual: "Extracted from the Tree of Life", ethicial sourcing, job creation, eco-friendly packaging.
+- **Copy & voice** — Sourcing and ritual: "Extracted from the Tree of Life", ethical sourcing, job creation, eco-friendly packaging.
 - **Why it matters** — Deep provenance (since 2010, Ghanaian shea, West African ingredients) with the least digital expression of any brand this size on the list. The highest-leverage redesign target in Nigeria.
 - **Build** — Shopify. Upgrading the hero to a single pinned ingredient sequence would modernise the entire brand perception.
 - **Awards & signals** — One of Nigeria's longest-running natural beauty brands
@@ -687,7 +687,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Modern bodycare designed for repetition*
 
-**Nigeria · Lagos / global — founder Ore Runsewe · WordPress + WooCommerce · 2026**
+**Nigeria · Nigeria · Lagos / global — founder Ore Runsewe · WordPress + WooCommerce · 2026**
 
 ![Arami Essentials](assets/img/arami.jpg)
 *product — Product photography (retailer listing).*
@@ -705,7 +705,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Yoruba ritual, quintessentially British*
 
-**UK · London — Nigerian founders Liha Okunniwa & Abi Oyepitan · Shopify · 2025**
+**UK · United Kingdom · London — Nigerian founders Liha Okunniwa & Abi Oyepitan · Shopify · 2025**
 
 ![LIHA Beauty](assets/img/liha.jpg)
 *product — Product photography from the brand's storefront.*
@@ -723,7 +723,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Shea butter with the cooperative in the frame*
 
-**Pan-African · Chicago, USA — Ghanaian-American founder Abena Boamah-Acheampong · Shopify · 2026**
+**Pan-African · United States · Chicago, USA — Ghanaian-American founder Abena Boamah-Acheampong · Shopify · 2026**
 
 ![Hanahana Beauty](assets/img/hanahana.jpg)
 *product — Product photography (retailer listing).*
@@ -741,7 +741,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Seaweed from Margate, compostable packaging, editorial journal*
 
-**UK · Margate, England — Dom Bridges (Haeckels successor) · Shopify · 2026**
+**UK · United Kingdom · Margate, England — Dom Bridges (Haeckels successor) · Shopify · 2026**
 
 ![Dulcie](assets/img/dulcie.jpg)
 *product — Product photography from dulcie.world — the compostable soap blocks. Not a UI capture.*
@@ -759,7 +759,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Dutch K-beauty, pastel and playful — with a caveat*
 
-**Europe · Eindhoven, Netherlands · Shopify · 2022** · status: archived
+**Europe · Netherlands · Eindhoven, Netherlands · Shopify · 2022** · status: archived
 
 ![MILU](assets/img/milu.jpg)
 *design — Site capture from the Awwwards entry.*
@@ -778,7 +778,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Night-care beauty staged as a nebula reflected in water*
 
-**Asia-Pacific · Japan · WordPress · 2024–2026**
+**Asia-Pacific · Japan · Japan · WordPress · 2024–2026**
 
 
 - **Motion & interaction** — Nebula reflections on water greet you on load; starfields sit behind the product photography; a broken grid keeps the eye moving and the Concept section runs a routine film inside an overlaid window frame.
@@ -794,7 +794,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *A 2018 WebGL/scroll pioneer that now reads as dated*
 
-**Europe · Zagreb, Croatia — by BROWNCATZ · Custom · 2018**
+**Europe · Croatia · Zagreb, Croatia — by BROWNCATZ · Custom · 2018**
 
 ![Skinfinity Cosmetics](assets/img/skinfinity.jpg)
 *photo — ⚠️ This capture is of a different "Skinfinity" (an aesthetics centre) — not the Croatian cosmetics site. Do not use it as a visual reference.*
@@ -812,7 +812,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *Condition cards instead of a nav bar — the catalogue as the homepage*
 
-**North America · San Francisco, USA — founded 2017; acquired Apostrophe for $190M in 2021 · Custom · 2017 → 2026**
+**North America · United States · San Francisco, USA — founded 2017; acquired Apostrophe for $190M in 2021 · Custom · 2017 → 2026**
 
 ![Hims](assets/img/hims.jpg)
 *screenshot — Live homepage — oversized two-tone headline and the condition-card grid with 3D objects.*
@@ -830,7 +830,7 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 
 *K-beauty formulation meets African botanicals — with a quiz in front of it*
 
-**Pan-African · Nairobi, Kenya — founded 2020 by Sneha Mehta and Jade Oyateru; active in Nigeria · WooCommerce · 2020 → 2026**
+**Pan-African · Kenya · Nairobi, Kenya — founded 2020 by Sneha Mehta and Jade Oyateru; active in Nigeria · WooCommerce · 2020 → 2026**
 
 ![Uncover Skincare](assets/img/uncover.webp)
 *photo — Brand campaign photography — four hands holding the colour-coded cartons. Not a UI capture.*
@@ -844,6 +844,42 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Stack** — WordPress + WooCommerce, Skin Quiz, Bookable esthetician consultations, WhatsApp ordering, Glow Glossary content hub
 - **Links** — [Live site](https://uncover.co.ke) · [Skin quiz](https://uncoverskincare.co/skinquiz/)
 
+## 47 — Rabito Clinic  **`CLINICAL`**
+
+*Africa's biggest dermatology practice — and the proof that reach is not a design problem*
+
+**Pan-African · Ghana · Accra, Ghana · Wix · 2026**
+
+![Rabito Clinic](assets/img/rabito.jpg)
+*photo — In-situ photograph of the Rabito front desk, c. 2023 — not a site capture.*
+
+- **Motion & interaction** — Stock Wix carousels and a scrolling partner-logo marquee. The only genuinely interactive element is a third-party AI chat widget bolted on in the corner, which opens without being asked and covers the mobile viewport.
+- **Art direction** — Clinical-corporate house style: a blue medical cross in the logotype, teal-and-navy palette, staff in branded scrubs photographed at reception. It reads as a hospital group, which is what it is — nothing here is trying to be a beauty brand, and that is defensible for the audience it serves.
+- **Copy & voice** — Scale as reassurance: "52 Years of Excellence | 19 Branches Nationwide". Stats do the persuading — 1,000,000 patients, 50+ professionals. Warmth arrives only in testimonials, which are long, unedited and clearly real.
+- **Why it matters** — Rabito is the closest thing Africa has to a dermatology network at scale, and its site is a Wix template. That is not a failure of taste so much as a correct read of its buyers: patients arriving via insurance partners and Google Maps, not design galleries. Include it because ACNIRET will be compared to it — and because the gap between the two is winnable on craft alone. Its MyCareMobile e-prescription-and-delivery loop is the operational bar, not the visual one.
+- **Build** — The lesson is structural, not aesthetic: a telemedicine front door, a booking calendar, an e-pharmacy and a branch locator, all under one domain. Any of that is achievable on Wix in a fortnight. The risk is exactly what happened here — six different page templates, three visual languages, and a chatbot that behaves like a pop-up ad.
+- **Palette** — #1BA9C7 / #0B2A5B / #F4F6F8
+- **Stack** — Wix, MyCareMobile telemedicine, Orimon AI chat bot
+- **Links** — [Live site](https://www.rabitoclinic.com) · [MyCareMobile](https://mycaremobile.com/) · [Dermatology service](https://www.rabitoclinic.com/dermatology)
+
+## 48 — Dr Derma  **`CLINICAL`**
+
+*Store-and-forward dermatology with the price on the tin — and a logo doing all the design work*
+
+**Pan-African · South Africa · Cape Town, South Africa · Wix · 2026**
+
+![Dr Derma](assets/img/dr-derma.jpg)
+*design — Brand wordmark with the gold magnifier — not a site capture.*
+
+- **Motion & interaction** — Effectively none. Wix testimonials carousel, hover states on cards, a sticky book button. The one motion idea on the site is an Instagram embed that autoplays nothing and links out.
+- **Art direction** — Black serif wordmark with a gold magnifying glass — closer to a private dental practice than a DTC skincare brand. The palette is genuinely elegant and consistently applied, but the layout is a Wix template with a partner-logo wall and a doctors grid of circular headshots.
+- **Copy & voice** — "South Africa's Largest Online Dermatology Provider." Credentials carry the argument: co-founded in 2020 by Dr Willie Visser, Head of Dermatology at Stellenbosch University. Positions itself explicitly against queues — "Skip the long queues and consult online".
+- **Why it matters** — Dr Derma runs the exact store-and-forward model ACNIRET runs: submit photos, a dermatologist reviews, diagnosis and e-script land in a patient dashboard. It is the most useful operational precedent in the file and the most instructive design failure. It has all four things patients actually want — named specialists, a stated price, a 48-hour turnaround, a secure dashboard — and presents them so plainly that none of it feels like a product. The identity is good enough to deserve a site; it just never got one.
+- **Build** — The four-part feature grid — priority access, online treatment, cost-effective, secure dashboard — is the correct information architecture for this model, executed with four clip-art icons. Reskin that grid with a real typeface and real photography and you would beat this site without adding a single feature.
+- **Palette** — #0A0A0A / #C4A265 / #FFFFFF
+- **Stack** — Wix, Secure patient dashboard, Pharmacy partnerships
+- **Links** — [Live site](https://www.drderma.co.za) · [Online treatment](https://www.drderma.co.za/online-treatment)
+
 ---
 
 # Verification notes
@@ -853,7 +889,10 @@ A verified teardown of interactive skincare and beauty landing pages — benchma
 - **Haeckels** — haeckels.co.uk now resolves to **Dulcie**, the successor brand from the same founder.
 - **Dermatica** — closing US operations December 2026, continuing in the UK.
 - **Apostrophe** — acquired by Hims & Hers for a reported $190M in 2021, shut down March 2025. Excluded as a live site.
+- **Rabito Clinic** and **Dr Derma** — both run on Wix; neither site's design matches its operational sophistication.
+- **Country counts** — derived from an explicit per-entry `country` field (18 distinct), not hand-maintained.
 - **TrueKind** — listed as Webflow in galleries, but its Prismic `_ipx` asset paths show a Next.js + Prismic build.
+- **Nymphai** — its Awwwards link previously pointed at Beauty in STEM's award page; corrected to awwwards.com/sites/nymphai-cosmetics.
 
 # Sources
 
