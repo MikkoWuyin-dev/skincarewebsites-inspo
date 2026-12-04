@@ -1,0 +1,13 @@
+# working scratch — raw image-search downloads
+image-search/
+
+# os noise
+.DS_Store
+
+# generated research exports
+research.docx
+
+# test-only deps (jsdom, installed ad hoc for DOM verification)
+node_modules/
+package.json
+package-lock.json
