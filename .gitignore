@@ -1,0 +1,5 @@
+# working scratch — raw image-search downloads
+image-search/
+
+# os noise
+.DS_Store
