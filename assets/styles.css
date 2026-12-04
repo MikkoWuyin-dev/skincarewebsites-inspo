@@ -1259,3 +1259,6 @@ a { color: inherit; }
 .gallery__eyebrow {
   margin-bottom: clamp(0.9rem, 2vw, 1.3rem);
 }
+
+/* `hidden` must win over the section's background/border decorations */
+.gallery[hidden] { display: none !important; }
