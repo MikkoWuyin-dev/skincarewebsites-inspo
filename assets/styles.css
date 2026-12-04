@@ -591,10 +591,21 @@ a { color: inherit; }
   color: var(--ink);
   display: grid;
   place-items: center;
-  transition: transform 0.3s var(--ease), background 0.3s;
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.9);
+  transition: transform 0.3s var(--ease), background 0.3s, opacity 0.25s, visibility 0.25s;
 }
 
-.panel__close:hover { transform: rotate(90deg); background: var(--ink); color: var(--paper); }
+/* only exists while the panel is open — otherwise it would float over the page */
+.panel.is-open ~ .panel__close,
+.panel.is-open .panel__close {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+}
+
+.panel__close:hover { transform: rotate(90deg) scale(1.05); background: var(--ink); color: var(--paper); }
 
 .panel__eyebrow { margin-bottom: 0.7rem; }
 

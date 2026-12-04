@@ -3,3 +3,6 @@ image-search/
 
 # os noise
 .DS_Store
+
+# generated research exports
+research.docx
