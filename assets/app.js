@@ -484,9 +484,49 @@
     }
   }
 
+  /* ------------------------------------------------- derived stats */
+
+  // Keep headline numbers honest by deriving them from the data instead of
+  // hand-editing five places every time an entry is added.
+  function syncStats() {
+    const african = SITES.filter(s => s.region === 'Nigeria' || s.region === 'Pan-African');
+    const nigerian = SITES.filter(s => s.region === 'Nigeria');
+    // "Award winners" means Awwwards specifically — that is what the label has
+    // always counted. CSSDA / CSS Winner / Siteinspire listings are not the same claim.
+    const awards = SITES.filter(s => (s.awards || []).some(a => /awwwards/i.test(a)));
+    const clinical = SITES.filter(s => s.cluster === 'clinical');
+    const countries = new Set(SITES.map(s => s.country).filter(Boolean));
+
+    const set = (sel, v) => { const el = $(sel); if (el) el.textContent = String(v); };
+    set('#stat-total', SITES.length);
+    set('#stat-awards', awards.length);
+    set('#stat-african', african.length);
+    set('#stat-clinical', clinical.length);
+
+    const afLabel = $('#stat-african-label');
+    if (afLabel) afLabel.textContent = `African · ${nigerian.length} Nigeria-based`;
+
+    const foot = $('#footer-counts');
+    if (foot) foot.textContent =
+      `${SITES.length} landing pages · ${countries.size} countries · ${african.length} African / Nigerian · ${clinical.length} clinical`;
+
+    const rc = $('#result-count');
+    if (rc) rc.textContent = `${SITES.length} pages`;
+
+    // keep the "N patterns worth stealing" headline in step with the cards
+    const noteCount = document.querySelectorAll('.notes .note').length;
+    const title = $('.insights__title');
+    if (title && noteCount) {
+      const words = ['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve'];
+      const word = words[noteCount] || String(noteCount);
+      title.innerHTML = `${word} patterns worth <em>stealing</em>`;
+    }
+  }
+
   /* ---------------------------------------------------------- boot */
 
   function boot() {
+    syncStats();
     buildFilters();
     render();
     wirePanel();
