@@ -310,6 +310,14 @@ a { color: inherit; }
   flex-direction: column;
   position: relative;
   transition: transform 0.55s var(--ease), box-shadow 0.55s var(--ease), border-color 0.4s var(--ease);
+  /* Visible by default. The entrance animation is opt-in via .js-anim on
+     <html>, added by app.js only once it can reveal reliably, so a stale
+     or blocked script can never leave the grid blank. */
+  opacity: 1;
+  transform: none;
+}
+
+.js-anim .card {
   opacity: 0;
   transform: translateY(22px);
 }

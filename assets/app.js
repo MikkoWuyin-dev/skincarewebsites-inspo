@@ -9,6 +9,7 @@
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canAnimate = 'IntersectionObserver' in window && !reduceMotion;
 
   const TIER_LABEL = { top: 'Tier 1', strong: 'Tier 2', watch: 'Tier 3' };
   const TIER_CLASS = { top: 'badge--top', strong: 'badge--strong', watch: 'badge--watch' };
@@ -250,16 +251,29 @@
     if (clinicalGrid) wireCovers(clinicalGrid);
 
     observeCards();
+
+    // Failsafe: if an observer callback never fires for a card (some mobile
+    // browsers pause IO for offscreen content, and bfcache restores can skip
+    // it entirely), force it visible rather than leave a blank section.
+    clearTimeout(revealTimer);
+    revealTimer = setTimeout(() => {
+      $$('.card:not(.is-in)').forEach(c => c.classList.add('is-in'));
+    }, 1200);
   }
 
   /* ---------------------------------------------------------- reveal */
 
   let io;
+  let revealTimer;
   function observeCards() {
-    if (!('IntersectionObserver' in window) || reduceMotion) {
+    if (!canAnimate) {
+      // No animation: cards are already visible by default, just make sure
+      // any previously hidden state is cleared.
+      document.documentElement.classList.remove('js-anim');
       $$('.card').forEach(c => c.classList.add('is-in'));
       return;
     }
+    document.documentElement.classList.add('js-anim');
     if (io) io.disconnect();
     io = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
