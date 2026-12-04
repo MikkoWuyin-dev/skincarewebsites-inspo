@@ -84,7 +84,7 @@
 
     clusterBar.innerHTML = clusters.map(c => {
       const n = c === 'all' ? SITES.length : countBy(s => s.cluster === c);
-      const label = c === 'all' ? 'All types' : (CLUSTER_LABEL[c] || c);
+      const label = c === 'all' ? 'All pages' : (CLUSTER_LABEL[c] || c);
       return `<button class="chip chip--cluster" type="button" data-group="cluster" data-value="${c}" aria-pressed="${c === state.cluster}">
         ${label}<span class="chip__count">${n}</span>
       </button>`;
@@ -179,33 +179,75 @@
 
   function render() {
     const grid = $('#grid');
+    const clinicalGrid = $('#clinical-grid');
+    const clinicalSection = $('#clinical-section');
+    const emptySlot = $('#empty-slot');
     const list = filtered();
     const counter = $('#result-count');
 
+    const emptyMsg = '<p class="empty">No landing pages match those filters. Try “Any motion” or “All regions”.</p>';
+
     if (!list.length) {
-      grid.innerHTML = '<p class="empty">No landing pages match those filters. Try “Any motion” or “All regions”.</p>';
+      grid.innerHTML = emptyMsg;
+      if (clinicalGrid) clinicalGrid.innerHTML = '';
+      if (clinicalSection) clinicalSection.hidden = true;
+      if (emptySlot) emptySlot.hidden = false;
       counter.textContent = '0 pages';
       return;
     }
+    if (emptySlot) emptySlot.hidden = true;
 
-    // curated order: keep tier grouping
     const order = { top: 0, strong: 1, watch: 2 };
-    const sorted = state.sort === 'curated'
-      ? list.slice().sort((a, b) => order[a.tier] - order[b.tier])
-      : list.slice().sort((a, b) => a.name.localeCompare(b.name));
+    const sortFn = state.sort === 'curated'
+      ? (a, b) => order[a.tier] - order[b.tier]
+      : (a, b) => a.name.localeCompare(b.name);
 
-    grid.innerHTML = sorted.map((s, i) => cardHTML(s, i)).join('');
-    // stash the rendered list for the panel
-    grid._rendered = sorted;
+    // The clinical cohort always renders into its own section, whatever the
+    // filters are — so it stays visible on first load instead of sitting at
+    // grid positions 11-13, 28-32 and 45-48. Indices are resolved against the
+    // full SITES array, so openPanel() works identically from either grid.
+    const clinicalItems = list.filter(s => s.cluster === 'clinical').sort(sortFn);
+    const brandItems = list.filter(s => s.cluster !== 'clinical').sort(sortFn);
 
-    counter.textContent = `${sorted.length} page${sorted.length === 1 ? '' : 's'}`;
+    const indexMap = {};
+    const clinicalCards = [];
+    const tag = (site) => {
+      indexMap[site.id] = site;
+      return SITES.indexOf(site);
+    };
 
-    // images: ensure covers are removed when an image loads fine
-    $$('.card__media img', grid).forEach(img => {
-      const cover = img.parentNode.querySelector('.card__cover');
-      if (cover) cover.style.display = 'none';
-      img.addEventListener('error', () => { img.remove(); if (cover) cover.style.display = ''; });
-    });
+    const brandHTML = brandItems.map(s => {
+      const idx = tag(s);
+      return cardHTML(s, idx);
+    }).join('');
+    grid.innerHTML = brandHTML || (clinicalItems.length
+      ? '<p class="empty">All matching pages are in the clinical section below.</p>'
+      : '');
+
+    if (clinicalGrid && clinicalSection) {
+      clinicalGrid.innerHTML = clinicalItems.map(s => {
+        const idx = tag(s);
+        return cardHTML(s, idx);
+      }).join('');
+      clinicalSection.hidden = clinicalItems.length === 0;
+    }
+
+    // stash both rendered lists for the panel to resolve indices against
+    grid._rendered = brandItems;
+    if (clinicalGrid) clinicalGrid._rendered = clinicalItems;
+
+    const total = brandItems.length + clinicalItems.length;
+    counter.textContent = `${total} page${total === 1 ? '' : 's'}`;
+
+    const wireCovers = (root) => {
+      $$('.card__media img', root).forEach(img => {
+        const cover = img.parentNode.querySelector('.card__cover');
+        if (cover) cover.style.display = 'none';
+        img.addEventListener('error', () => { img.remove(); if (cover) cover.style.display = ''; });
+      });
+    };
+    wireCovers(grid);
+    if (clinicalGrid) wireCovers(clinicalGrid);
 
     observeCards();
   }
@@ -242,8 +284,7 @@
   let lastFocus = null;
 
   function openPanel(index) {
-    const list = $('#grid')._rendered || SITES;
-    const site = list[Number(index)];
+    const site = SITES[Number(index)];
     if (!site) return;
     lastFocus = document.activeElement;
 
@@ -385,9 +426,20 @@
   }
 
   function wirePanel() {
-    $('#grid').addEventListener('click', (e) => {
-      const card = e.target.closest('.card');
-      if (card) openPanel(card.dataset.index);
+    ['#grid', '#clinical-grid'].forEach(sel => {
+      const el = $(sel);
+      if (!el) return;
+      el.addEventListener('click', (e) => {
+        const card = e.target.closest('.card');
+        if (card) openPanel(card.dataset.index);
+      });
+    });
+
+    const reset = $('#reset-filters');
+    if (reset) reset.addEventListener('click', () => {
+      state.tier = 'all'; state.cluster = 'all'; state.region = 'all'; state.tech = 'all';
+      $$('.chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.value === 'all')));
+      render();
     });
     $('#panel-close').addEventListener('click', closePanel);
     document.addEventListener('keydown', (e) => {

@@ -97,7 +97,33 @@
 <main>
   <section class="gallery">
     <div class="wrap">
+      <p class="eyebrow gallery__eyebrow">Brand-led · the full set</p>
       <div class="grid" id="grid"></div>
+
+      <div class="empty-slot" id="empty-slot" hidden>
+        <p class="empty-slot__title">No landing pages match those filters.</p>
+        <button class="btn btn--ghost" type="button" id="reset-filters">Reset all filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------- CLINICAL SECTION ---------------------- -->
+  <!-- Shown by default so the assessment-led cohort is visible on the page,
+       not buried at grid positions 11-13, 28-32 and 45-48. -->
+  <section class="gallery gallery--clinical" id="clinical-section">
+    <div class="wrap">
+      <header class="gallery__head">
+        <p class="eyebrow">Clinical · assessment-led</p>
+        <h2 class="gallery__title">Sites that ask you a question <em>before</em> they sell you anything</h2>
+        <p class="gallery__lede">
+          The cohort adjacent to <a href="https://www.acniret.com/" target="_blank" rel="noopener noreferrer">acniret.com</a> —
+          telehealth, prescription skincare and dermatology. They are almost motionless, and they still beat
+          the brand sites, because credibility is the aesthetic here.
+          <strong>Rabito Clinic</strong> (Accra) and <strong>Dr Derma</strong> (Cape Town) are the African
+          comparables; <strong>Uncover</strong> (Nairobi) is the regional brand play.
+        </p>
+      </header>
+      <div class="grid grid--clinical" id="clinical-grid"></div>
     </div>
   </section>
 

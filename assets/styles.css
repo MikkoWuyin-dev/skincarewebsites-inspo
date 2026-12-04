@@ -1183,3 +1183,79 @@ a { color: inherit; }
   background: color-mix(in srgb, var(--sage, #637363) 88%, black 4%);
   color: #fff;
 }
+
+/* ------------------------------------------------------------------ */
+/*  Clinical section — its own visible block, not buried in the grid   */
+/* ------------------------------------------------------------------ */
+
+.gallery--clinical {
+  border-top: 1px solid var(--line);
+  background:
+    radial-gradient(115% 85% at 50% 0%, color-mix(in srgb, var(--sage, #637363) 9%, transparent) 0%, transparent 62%),
+    var(--paper);
+}
+
+.gallery__head {
+  max-width: 46rem;
+  margin-bottom: clamp(1.6rem, 3.5vw, 2.6rem);
+}
+
+.gallery__title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 3.2vw, 2.3rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  margin: 0.35rem 0 0.7rem;
+  text-wrap: balance;
+}
+
+.gallery__title em {
+  font-style: italic;
+  color: var(--clay-deep, #7a4b39);
+}
+
+.gallery__lede {
+  font-size: clamp(0.92rem, 1.4vw, 1.02rem);
+  line-height: 1.62;
+  color: var(--ink-soft, #55504a);
+  max-width: 40rem;
+}
+
+.gallery__lede a {
+  color: var(--clay-deep, #7a4b39);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.gallery__lede strong { font-weight: 600; color: var(--ink); }
+
+/* clinical cards lean sage instead of clay so the section reads as a cohort */
+.grid--clinical .card {
+  border-color: color-mix(in srgb, var(--sage, #637363) 22%, var(--line));
+}
+
+.grid--clinical .card:hover,
+.grid--clinical .card:focus-visible {
+  border-color: color-mix(in srgb, var(--sage, #637363) 46%, var(--line));
+}
+
+/* empty state */
+.empty-slot {
+  text-align: center;
+  padding: clamp(2.5rem, 7vw, 5rem) 1rem;
+}
+
+.empty-slot__title {
+  font-size: 1.05rem;
+  color: var(--ink-soft, #55504a);
+  margin-bottom: 1.1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery--clinical { background: var(--paper); }
+}
+
+.gallery__eyebrow {
+  margin-bottom: clamp(0.9rem, 2vw, 1.3rem);
+}
