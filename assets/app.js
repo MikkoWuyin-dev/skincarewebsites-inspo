@@ -13,6 +13,11 @@
   const TIER_LABEL = { top: 'Tier 1', strong: 'Tier 2', watch: 'Tier 3' };
   const TIER_CLASS = { top: 'badge--top', strong: 'badge--strong', watch: 'badge--watch' };
 
+  const CLUSTER_LABEL = {
+    clinical: 'Clinical / assessment-led',
+    brand: 'Brand-led'
+  };
+
   const TECH_LABEL = {
     'WebGL/3D': 'WebGL / 3D',
     'GSAP': 'GSAP',
@@ -34,6 +39,7 @@
 
   const state = {
     tier: 'all',
+    cluster: 'all',
     region: 'all',
     tech: 'all',
     sort: 'curated'
@@ -62,6 +68,7 @@
   /* ---------------------------------------------------------- filters */
 
   function buildFilters() {
+    const clusterBar = $('#filter-cluster');
     const regionBar = $('#filter-region');
     const techBar = $('#filter-tech');
     const tierBar = $('#filter-tier');
@@ -72,6 +79,16 @@
     )];
 
     const countBy = (fn) => SITES.filter(fn).length;
+
+    const clusters = ['all', ...Array.from(new Set(SITES.map(s => s.cluster).filter(Boolean)))];
+
+    clusterBar.innerHTML = clusters.map(c => {
+      const n = c === 'all' ? SITES.length : countBy(s => s.cluster === c);
+      const label = c === 'all' ? 'All types' : (CLUSTER_LABEL[c] || c);
+      return `<button class="chip chip--cluster" type="button" data-group="cluster" data-value="${c}" aria-pressed="${c === state.cluster}">
+        ${label}<span class="chip__count">${n}</span>
+      </button>`;
+    }).join('');
 
     regionBar.innerHTML = regions.map(r => {
       const n = r === 'all' ? SITES.length : countBy(s => s.region === r);
@@ -113,6 +130,7 @@
   function filtered() {
     return SITES.filter(s => {
       if (state.tier !== 'all' && s.tier !== state.tier) return false;
+      if (state.cluster !== 'all' && (s.cluster || 'brand') !== state.cluster) return false;
       if (state.region !== 'all' && s.region !== state.region) return false;
       if (state.tech !== 'all' && !(s.techniques || []).includes(state.tech)) return false;
       return true;
@@ -123,6 +141,7 @@
     const c1 = (site.palette && site.palette[0]) || '#e9c4c7';
     const c2 = (site.palette && site.palette[1]) || '#8a8577';
     const isNG = site.region === 'Nigeria' || /Nigeri/.test(site.basedIn || '');
+    const isClinical = site.cluster === 'clinical';
     const techniques = (site.techniques || []).slice(0, 3);
 
     const media = site.image
@@ -143,6 +162,7 @@
           <div class="card__tags">
             <span class="badge ${TIER_CLASS[site.tier]}">${TIER_LABEL[site.tier]}</span>
             ${isNG ? '<span class="badge badge--ng">Nigeria / African</span>' : ''}
+            ${isClinical ? '<span class="badge badge--clinical">Clinical</span>' : ''}
           </div>
           ${imgType}
         </div>
@@ -257,7 +277,7 @@
 
     $('#panel-scroll').innerHTML = `
       <p class="eyebrow panel__eyebrow">
-        ${TIER_LABEL[site.tier]} ${isNG ? ' · Nigeria / African' : ''} ${site.year ? ' · ' + site.year : ''}
+        ${TIER_LABEL[site.tier]} ${site.cluster === 'clinical' ? ' · Clinical' : ''} ${isNG ? ' · Nigeria / African' : ''} ${site.year ? ' · ' + site.year : ''}
       </p>
       <h2 class="panel__title" id="panel-title">${site.name}</h2>
       <p class="panel__tagline">${site.tagline}</p>

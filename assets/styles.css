@@ -256,6 +256,14 @@ a { color: inherit; }
   color: var(--paper);
 }
 
+/* the clinical / assessment-led cluster gets a quiet sage tint so the
+   acniret.com-adjacent set is findable at a glance without shouting */
+.chip--cluster[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--sage, #637363) 16%, transparent);
+  border-color: color-mix(in srgb, var(--sage, #637363) 45%, transparent);
+  color: var(--ink);
+}
+
 .chip__count {
   opacity: 0.5;
   font-variant-numeric: tabular-nums;
@@ -1168,4 +1176,10 @@ a { color: inherit; }
   .card { opacity: 1; transform: none; }
   [data-reveal] { opacity: 1; transform: none; }
   .split span { opacity: 1; transform: none; }
+}
+
+/* clinical / assessment-led marker */
+.badge--clinical {
+  background: color-mix(in srgb, var(--sage, #637363) 88%, black 4%);
+  color: #fff;
 }

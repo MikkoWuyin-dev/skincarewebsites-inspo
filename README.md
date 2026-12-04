@@ -1,6 +1,6 @@
 # Skin in Motion — skincare landing-page inspiration
 
-A verified research dossier of **36 skincare and beauty landing pages** with outstanding
+A verified research dossier of **46 skincare and beauty landing pages** with outstanding
 motion, interaction and art direction — benchmarked against [honeydew.com](https://www.honeydew.com/),
 with **African and Nigerian brands surfaced throughout**.
 
@@ -12,10 +12,11 @@ with **African and Nigerian brands surfaced throughout**.
 
 | | |
 |---|---|
-| **Pages reviewed** | 36 |
+| **Pages reviewed** | 46 |
 | **Award winners** | 11 (Awwwards SOTD / Honorable Mention) |
 | **African / Nigerian** | 10 |
-| **Tiering** | Tier 1 (10) · Tier 2 (14) · Tier 3 (10) |
+| **Clinical / assessment-led** | 10 (teledermatology, prescription, diagnostics) |
+| **Tiering** | Tier 1 (13) · Tier 2 (19) · Tier 3 (14) |
 | **Verified** | Dec 2026 — every URL checked against the live site, an award entry, or a design-gallery listing |
 
 Each entry carries a full teardown:
@@ -30,7 +31,7 @@ Each entry carries a full teardown:
 
 ```
 index.html            the gallery: masthead, filters, cards, detail panel, motion lab
-src/data.js           the research dataset (36 entries, all copy + links)
+src/data.js           the research dataset (46 entries, all copy + links)
 assets/styles.css     design system, scroll reveals, responsive + reduced-motion support
 assets/app.js         filtering, detail panel, IntersectionObserver reveals, motion lab
 assets/img/           reference imagery (label-honest: screenshot / hero / design / product / photo)
@@ -54,6 +55,16 @@ python3 -m http.server 8000
 - **Tier 3 — worth a look on purpose.** African/Nigerian market context, adjacent categories
   (fragrance, haircare), or cautionary tales.
 
+### The clinical cluster
+
+Ten entries are tagged `cluster: clinical` — the assessment-led, teledermatology and
+prescription-skincare cohort adjacent to [acniret.com](https://www.acniret.com/): Curology,
+Ro Derm, Dermatica, Skin + Me, Agency, Musely, Typology, Renude, Hims and Uncover Skincare.
+Filter to them with the **Clinical / assessment-led** chip in the gallery.
+
+These sites are the counter-example to everything else in the file: they win on typography
+and photography discipline rather than motion. See *What the research says* for why.
+
 ## Verification notes
 
 Three findings that change how you should read the usual "best skincare websites" listicles:
@@ -64,6 +75,10 @@ Three findings that change how you should read the usual "best skincare websites
    that remains.
 3. **Haeckels** — `haeckels.co.uk` now resolves to **Dulcie**, the successor brand from the same
    founder. The design language survives; the brand name does not.
+4. **Dermatica** is closing its US operations in December 2026 while continuing in the UK —
+   a reminder that design quality and market fit are separate problems.
+5. **Apostrophe** was acquired by Hims & Hers for a reported $190M in 2021, then shut down in
+   March 2025 and folded into the main platform. It is not in the dataset as a live site.
 
 Two corrections to claims repeated across design galleries: **TrueKind** is listed as Webflow in
 several directories, but its own asset paths (`_ipx`, Prismic) show a Next.js + Prismic build; and
@@ -96,3 +111,6 @@ Where an image is a product shot rather than a UI capture, the card and panel sa
 5. **The most copyable effects are a loader, a mask wipe, a magnetic button and a word rise** —
    80% of perceived craft for 5% of the budget. All six are demonstrated live in the gallery's
    **Motion Lab**.
+6. **Clinical sites win on a typeface, not on animation.** The assessment-led cohort is nearly
+   motionless. Curology's Skintype, Dermatica's journal-footnote typeface and Pentagram's
+   condition tags do the work. For a prescription service, credibility *is* the aesthetic.
