@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skin in Motion — Skincare Landing Page Inspiration</title>
+<meta name="description" content="A curated, verified teardown of 48 skincare landing pages with brilliant motion and interaction — benchmarked against Honeydew, with African and Nigerian brands and a teledermatology cluster surfaced.">
+<meta name="theme-color" content="#f4efe7">
+
+<meta property="og:title" content="Skin in Motion — Skincare Landing Page Inspiration">
+<meta property="og:description" content="48 verified skincare landing pages with brilliant animation, interaction and art direction — including 12 clinical and assessment-led sites. Built to beat the Honeydew benchmark.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Non-blocking webfont load: the preview iframe has no network, so a plain
+     stylesheet link would stall first paint. media="print" + onload swaps it in
+     once it arrives; var(--serif)/var(--sans) already declare Georgia/system
+     fallbacks, so the page renders immediately either way. -->
+<link rel="stylesheet" media="print" onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500;600&display=swap">
+<noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500;600&display=swap">
+</noscript>
+<link rel="stylesheet" href="assets/styles.css?v=a5e677e9">
+</head>
+<body>
+
+<!-- ============================== MASTHEAD ============================== -->
+<header class="masthead">
+  <div class="wrap">
+    <div class="topbar">
+      <span class="topbar__mark">Skin<span>.</span>in<span>.</span>Motion</span>
+      <span class="topbar__meta">Landing-page research · <span id="year">2026</span></span>
+    </div>
+
+    <h1 class="masthead__title">
+      Skincare pages that <em>actually move</em>
+    </h1>
+
+    <div class="masthead__body">
+      <p class="masthead__lede">
+        A verified sweep of the web for skincare landing pages that meet or beat
+        <strong>honeydew.com</strong> — the benchmark for scroll choreography in dermatology.
+        Every entry below was checked against the live site or its award archive, scored on
+        <strong>motion, art direction, voice and build feasibility</strong>, and tagged with what
+        you could realistically ship. African and Nigerian brands are surfaced throughout,
+        not appended as an afterthought.
+      </p>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat__num" id="stat-total">48</span>
+          <span class="stat__label">Pages reviewed</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-awards">11</span>
+          <span class="stat__label">Award winners</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-african">12</span>
+          <span class="stat__label" id="stat-african-label">African · 5 Nigeria-based</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-clinical">12</span>
+          <span class="stat__label">Clinical / assessment-led</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>WebGL product theatre</span><span>Sticky scroll chapters</span><span>Kinetic type</span>
+      <span>Custom cursors</span><span>Paper-cut 3D worlds</span><span>Shader image warps</span>
+      <span>Editorial restraint</span><span>Loaders &amp; page transitions</span>
+      <span>WebGL product theatre</span><span>Sticky scroll chapters</span><span>Kinetic type</span>
+      <span>Custom cursors</span><span>Paper-cut 3D worlds</span><span>Shader image warps</span>
+      <span>Editorial restraint</span><span>Loaders &amp; page transitions</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============================== FILTERS ============================== -->
+<nav class="filters" aria-label="Filter landing pages">
+  <div class="wrap filters__inner">
+    <div id="filter-tier" style="display:contents"></div>
+    <div id="filter-cluster" style="display:contents"></div>
+    <div id="filter-region" style="display:contents"></div>
+    <div id="filter-tech" style="display:contents"></div>
+    <span class="filters__spacer"></span>
+    <span class="filters__count" id="result-count" aria-live="polite">48 pages</span>
+  </div>
+</nav>
+
+<!-- ============================== GALLERY ============================== -->
+<main>
+  <section class="gallery">
+    <div class="wrap">
+      <p class="eyebrow gallery__eyebrow">Brand-led · the full set</p>
+      <div class="grid" id="grid"></div>
+
+      <div class="empty-slot" id="empty-slot" hidden>
+        <p class="empty-slot__title">No landing pages match those filters.</p>
+        <button class="btn btn--ghost" type="button" id="reset-filters">Reset all filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------- CLINICAL SECTION ---------------------- -->
+  <!-- Shown by default so the assessment-led cohort is visible on the page,
+       not buried at grid positions 11-13, 28-32 and 45-48. -->
+  <section class="gallery gallery--clinical" id="clinical-section">
+    <div class="wrap">
+      <header class="gallery__head">
+        <p class="eyebrow">Clinical · assessment-led</p>
+        <h2 class="gallery__title">Sites that ask you a question <em>before</em> they sell you anything</h2>
+        <p class="gallery__lede">
+          The cohort adjacent to <a href="https://www.acniret.com/" target="_blank" rel="noopener noreferrer">acniret.com</a> —
+          telehealth, prescription skincare and dermatology. They are almost motionless, and they still beat
+          the brand sites, because credibility is the aesthetic here.
+          <strong>Rabito Clinic</strong> (Accra) and <strong>Dr Derma</strong> (Cape Town) are the African
+          comparables; <strong>Uncover</strong> (Nairobi) is the regional brand play.
+        </p>
+      </header>
+      <div class="grid grid--clinical" id="clinical-grid"></div>
+    </div>
+  </section>
+
+  <!-- ------------------------- MOTION LAB ------------------------- -->
+  <section class="lab" id="motion-lab">
+    <div class="wrap">
+      <div class="lab__head">
+        <div>
+          <p class="eyebrow">The motion lab</p>
+          <h2 class="lab__title">Six moves you can <em>lift</em> this week</h2>
+        </div>
+        <p class="lab__lede">
+          Every effect below runs live on this page — no libraries, no video. Hover, click and
+          drag them to feel the physics. These are the highest-leverage interactions across the
+          whole collection, ranked by impact per hour of build.
+        </p>
+      </div>
+
+      <div class="lab__grid">
+        <div class="lab__cell">
+          <h4>01 — Magnetic hover</h4>
+          <div class="lab__stage">
+            <div class="magnet" id="magnet" aria-hidden="true">✦</div>
+          </div>
+          <p>Buttons lean toward the cursor. Seen on Nymphai and Deon Libra; 12 lines of JS.</p>
+        </div>
+
+        <div class="lab__cell">
+          <h4>02 — Word-by-word rise</h4>
+          <div class="lab__stage">
+            <div class="split" id="split" data-text="Clean. Conscious. Clinical.">Clean. Conscious. Clinical.</div>
+          </div>
+          <p>Masked per-word reveals. The TrueKind signature — click to replay.</p>
+        </div>
+
+        <div class="lab__cell">
+          <h4>03 — Infinite ticker</h4>
+          <div class="lab__stage">
+            <div class="mini-marquee">
+              <div>
+                <span>SKINCARE FOR ALL ✦</span><span>HEADER ANIMATION ON SCROLL ✦</span>
+                <span>SKINCARE FOR ALL ✦</span><span>HEADER ANIMATION ON SCROLL ✦</span>
+                <span>SKINCARE FOR ALL ✦</span><span>HEADER ANIMATION ON SCROLL ✦</span>
+              </div>
+            </div>
+          </div>
+          <p>Pure CSS. The cheapest premium signal on the list — see 54 Thrones' ✦ rail.</p>
+        </div>
+
+        <div class="lab__cell">
+          <h4>04 — 3D tilt card</h4>
+          <div class="lab__stage" style="perspective:600px">
+            <div class="tilt" id="tilt">Bottle</div>
+          </div>
+          <p>Perspective on pointer. Sells depth without a WebGL budget — CREMERI's trick.</p>
+        </div>
+
+        <div class="lab__cell">
+          <h4>05 — Cursor companion</h4>
+          <div class="lab__stage" style="padding:0">
+            <div class="blobstage" id="blobstage">
+              <span class="blob"></span>
+              <span class="blobstage__label">move me</span>
+            </div>
+          </div>
+          <p>Soft blob trails the pointer. Garoa and Nymphai use a version of this.</p>
+        </div>
+
+        <div class="lab__cell">
+          <h4>06 — Scroll progress</h4>
+          <div class="lab__stage">
+            <div class="progress-demo">
+              <span class="progress-demo__fill" id="progress-fill"></span>
+              <span class="progress-demo__num" id="progress-num">00</span>
+            </div>
+          </div>
+          <p>Scroll-linked feedback. The quiet utility move behind every scroll-driven site here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------------- INSIGHTS ------------------------- -->
+  <section class="insights">
+    <div class="wrap">
+      <div class="insights__head">
+        <div>
+          <p class="eyebrow">What the research says</p>
+          <h2 class="insights__title">Eight patterns worth <em>stealing</em></h2>
+        </div>
+        <p class="insights__lede">
+          Distilled from the 48 teardowns. If you only read one page of this research, read this one.
+        </p>
+      </div>
+
+      <div class="notes">
+        <article class="note">
+          <h3>Motion is no longer the differentiator — pacing is</h3>
+          <p>Honeydew already owns scroll choreography. Every award-winning site in this set that beats it does so with <em>slowness</em>: one idea per viewport, long eases, fewer sections that work harder. Beauty in STEM and Dieux out-class most WebGL sites by withholding.</p>
+        </article>
+
+        <article class="note">
+          <h3>The strongest 2026 site is Italian, small, and specific</h3>
+          <p>Nymphai sells donkey milk with Greek-myth branding and 3D product theatre inside a Shopify cart. It proves the winning strategy for a challenger brand: be <em>more specific</em> than a giant can afford to be. That is a positioning budget, not a dev budget.</p>
+        </article>
+
+        <article class="note">
+          <h3>Africa's advantage is provenance, and it is being left on the table</h3>
+          <p>Koba (safou), Epara (marula/moringa), TWYG (totarol) all build a world around one regional active and win awards or shelf space doing it. Oríki, R&amp;R and DANG own equally strong material — cooperatives, farms, Lagos — and present it as a product grid. The gap is storytelling, not ingredients.</p>
+        </article>
+
+        <article class="note">
+          <h3>3D only works when it replaces a gallery</h3>
+          <p>CREMERI, Nymphai and Garoa use WebGL to make a product rotatable where a flat JPEG used to sit. Sites that add 3D decoration to a hero age fastest — Skinfinity's 2018 WebGL now reads as a period piece. Choreography ages; typography and photography do not.</p>
+        </article>
+
+        <article class="note">
+          <h3>The most copyable effect is a loader and a page transition</h3>
+          <p>TrueKind's awwwards score was driven by animation (8.8) despite weak accessibility (6.0) — and its whole system is doable in CSS plus a little JS. Loaders, mask wipes, magnetic buttons and word rises give 80% of the perceived craft for 5% of a WebGL budget.</p>
+        </article>
+
+        <article class="note">
+          <h3>Restraint is a luxury signal</h3>
+          <p>rhode, Nécessaire and Susanne Kaufmann are the most commercially valuable sites here and they barely animate anything. When the brief drifts toward spectacle, ask what the motion <em>proves</em>. If the answer is "nothing", the money belongs in photography and type.</p>
+        </article>
+
+        <article class="note">
+          <h3>Build feasibility: everything is Shopify or Framer</h3>
+          <p>Of the awarded sites, the majority run on Shopify (Nymphai, Beauty in STEM, Koba, TWIG, Gisou, Topicals) or Framer (Lóvi). Only the museum-pieces — La Rosée, Garoa — needed a bespoke stack. A Nigerian brand can reach tier-2 quality on Shopify alone.</p>
+        </article>
+
+        <article class="note">
+          <h3>Clinical sites win on a typeface, not on animation</h3>
+          <p>The assessment-led cluster — Curology, Dermatica, Ro Derm, Musely — is almost motionless. What carries them is typography and photography discipline: Curology's Skintype, Dermatica's journal-footnote typeface, Pentagram's condition tags over unretouched portraits. For a prescription service, <em>credibility is the aesthetic</em>. Motion would actively hurt.</p>
+        </article>
+
+        <article class="note">
+          <h3>Show the condition, name it precisely</h3>
+          <p>Musely opens its diagnostic with photographs of melasma, sun spots and acne scarring rather than a smiling model — and names each one literally. That single decision does more trust work than any "confidence" copy. For a Lagos hyperpigmentation brand, this is the most transferable idea in the file, and the market is far larger here than in California.</p>
+        </article>
+      
+        <article class="note">
+          <h3>Africa's clinical sites are beating global ones on access — and losing on design</h3>
+          <p>Rabito runs 19 branches and an e-prescription-and-delivery loop across Ghana; Dr Derma puts a named specialist, a stated price and a 48-hour turnaround in front of a patient in Cape Town. Both are years ahead of ACNIRET operationally and both run on <em>Wix templates</em>. Nobody in African teledermatology has yet designed the category. That seat is empty.</p>
+        </article>
+</div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <h2 class="footer__title">Skin in Motion — a research dossier</h2>
+      <p class="footer__note">
+        Compiled December 2026. Every URL was checked against the live site, an awards entry or a
+        design-gallery listing; entries whose sites have since changed are labelled. Colour swatches
+        and platform tags come from the sites' own published data.
+      </p>
+    </div>
+    <div class="footer__bottom">
+      <span id="footer-counts">48 landing pages · 18 countries · 12 African / Nigerian · 12 clinical</span>
+      <span>Sources: Awwwards · CSSDA · Siteinspire · Lapa Ninja · ecomm.design · live sites</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================== DETAIL PANEL ============================== -->
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" aria-hidden="true">
+  <div class="panel__media">
+    <div class="panel__media-note" id="panel-note"></div>
+  </div>
+  <div class="panel__scroll" id="panel-scroll"></div>
+  <button class="panel__close" id="panel-close" type="button" aria-label="Close teardown">✕</button>
+</div>
+
+<script src="src/data.js?v=be19211c"></script>
+<script src="assets/app.js?v=1890ca3f"></script>
+</body>
+</html>
